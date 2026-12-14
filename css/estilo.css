@@ -859,6 +859,31 @@ button:disabled { cursor: default; }
 .pontinhos span { width: 18px; height: 18px; border-radius: 50%; border: 3px solid var(--preto); }
 .pontinhos span.ativo { background: var(--verde); }
 
+/* ---------- Crédito ---------- */
+
+.assinatura {
+  position: absolute;
+  right: 22px;
+  bottom: 16px;
+  z-index: 40;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 12px 5px;
+  font-family: var(--fonte-maquina);
+  font-weight: 700;
+  font-size: 17px;
+  color: #fff;
+  text-decoration: none;
+  background: rgba(13, 13, 13, .55);
+  border-radius: 6px;
+  opacity: .8;
+  transition: opacity .15s;
+  animation: surgir .5s ease-out both 2.4s;
+}
+.assinatura:hover { opacity: 1; }
+.assinatura svg { width: 20px; height: 20px; flex: none; }
+
 /* ---------- Acessibilidade: menos movimento ---------- */
 
 @media (prefers-reduced-motion: reduce) {

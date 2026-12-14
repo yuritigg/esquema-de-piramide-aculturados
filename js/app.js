@@ -185,6 +185,14 @@
     </div>`;
   }
 
+  /* Crédito do desenvolvedor (telas inicial e final). */
+  function assinatura() {
+    return `<a class="assinatura" href="https://www.instagram.com/ydtiggemann/" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5" fill="none" stroke="currentColor" stroke-width="2"/>
+      <circle cx="12" cy="12" r="4.3" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.4" cy="6.6" r="1.3" fill="currentColor"/></svg>
+      <span>Jogo desenvolvido por: Yuri Tiggemann - @ydtiggemann</span></a>`;
+  }
+
   function adesivo(nome, x, y, largura, r, d) {
     return `<img class="adesivo" src="assets/${nome}" alt="" draggable="false" style="left:${x}px;top:${y}px;width:${largura}px;--r:${r}deg;--d:${d}s">`;
   }
@@ -349,7 +357,8 @@
         ${temSalvo ? '<button class="botao azul" style="--r:-2deg;--d:1.9s" data-acao="continuar">CONTINUAR PARTIDA</button>' : ""}
         <button class="botao chamativo" style="--r:-2deg;--d:2s" data-acao="jogar">JOGAR</button>
         <button class="botao branco" style="--r:2deg;--d:2.15s" data-acao="regras">COMO JOGAR</button>
-      </div>`;
+      </div>
+      ${assinatura()}`;
   }
 
   /* ================= 2. Como jogar ================= */
@@ -1119,7 +1128,8 @@
         <div class="vitoria-nome">${esc(v.nome)}</div>
         <button class="botao chamativo" data-acao="ver-classificacao" style="--d:2.6s">VER CLASSIFICAÇÃO</button>
       </div>
-      <div style="position:absolute;inset:0;pointer-events:none;overflow:hidden">${confete}</div>`;
+      <div style="position:absolute;inset:0;pointer-events:none;overflow:hidden">${confete}</div>
+      ${assinatura()}`;
   }
 
   function telaClassificacao() {
@@ -1148,7 +1158,7 @@
           <button class="botao azul pequeno" data-acao="novos-jogadores" style="--d:1.5s">NOVOS JOGADORES</button>
           <button class="botao chamativo" data-acao="jogar-de-novo" style="--d:1.6s">JOGAR DE NOVO</button>
         </div>`,
-    });
+    }) + assinatura();
   }
 
   /* ================= Modal e menu ================= */
