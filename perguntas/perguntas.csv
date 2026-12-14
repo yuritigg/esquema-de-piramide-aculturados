@@ -1,26 +1,451 @@
 nivel,categoria,pergunta,a,b,c,d,correta
-1,Geografia,Quem pega praia no Brasil mergulha em qual oceano?,Índico,Atlântico,Ártico,Pacífico,B
+1,Geografia,Quem pega praia no Brasil mergulha em qual oceano?,Atlântico,Índico,Ártico,Pacífico,A
 1,Matemática e lógica,Quantos dias tem um ano bissexto?,364,365,366,367,C
+1,História,Quem comandava a esquadra portuguesa que chegou ao Brasil em 1500?,Pedro Álvares Cabral,Cristóvão Colombo,Vasco da Gama,Fernão de Magalhães,A
+1,Geografia,Qual é a capital do Brasil?,Rio de Janeiro,Brasília,São Paulo,Salvador,B
+1,Ciência,Qual planeta é conhecido como Planeta Vermelho?,Vênus,Júpiter,Saturno,Marte,D
+1,Matemática e lógica,Quanto é 7 × 8?,54,48,64,56,D
+1,Cultura geral,Quantas cores tem o arco-íris?,5,6,8,7,D
+1,Culinária,Qual fruta é a base do guacamole?,Banana,Abacate,Maçã,Mamão,B
+1,Esportes,Quantos jogadores de cada time ficam em campo numa partida de futebol?,11,9,10,12,A
+1,Entretenimento,Qual é o nome do rato mais famoso da Disney?,Mickey,Jerry,Stuart Little,Ligeirinho,A
+1,Língua portuguesa,Qual é o plural de 'pão'?,Pães,Pãos,Pões,Pãis,A
+1,Tecnologia,Qual destes aparelhos é usado para digitar textos no computador?,Monitor,Impressora,Teclado,Caixa de som,C
+1,Ciência,Quantas patas tem uma aranha?,8,4,6,10,A
+1,Cultura geral,Quantas horas tem um dia?,12,20,36,24,D
+1,Geografia,Qual é o maior país da América do Sul?,Brasil,Argentina,Peru,Colômbia,A
+1,História,Em que dia se comemora a Independência do Brasil?,15 de novembro,21 de abril,12 de outubro,7 de setembro,D
+1,Esportes,Em qual esporte se usa uma raquete e uma peteca?,Tênis,Squash,Badminton,Pingue-pongue,C
+1,Entretenimento,Qual é o nome do boneco de madeira cujo nariz cresce quando ele mente?,Gepeto,Pinóquio,Peter Pan,Aladim,B
+1,Culinária,Qual é o principal ingrediente da pipoca?,Arroz,Trigo,Feijão,Milho,D
+1,Língua portuguesa,Qual é o antônimo de 'alto'?,Grande,Largo,Baixo,Comprido,C
+1,Matemática e lógica,Quantos lados tem um triângulo?,4,5,3,6,C
+1,Tecnologia,Qual empresa criou o iPhone?,Samsung,Google,Apple,Microsoft,C
+1,Cultura geral,Qual animal é conhecido como o 'rei da selva'?,Tigre,Elefante,Gorila,Leão,D
+1,Ciência,Em que estado físico a água fica quando vira gelo?,Sólido,Líquido,Gasoso,Plasma,A
+1,Cultura geral,Qual cor resulta da mistura de azul com amarelo?,Roxo,Laranja,Verde,Marrom,C
+1,Geografia,Em que continente fica o Egito?,África,Ásia,Europa,Oceania,A
+1,Esportes,Qual é a cor do cartão que expulsa um jogador no futebol?,Amarelo,Azul,Vermelho,Verde,C
+1,Entretenimento,Qual super-herói é conhecido como o 'Homem-Morcego'?,Super-Homem,Homem-Aranha,Batman,Lanterna Verde,C
+1,História,Qual navegador chegou à América em 1492?,Pedro Álvares Cabral,Vasco da Gama,Américo Vespúcio,Cristóvão Colombo,D
+1,Culinária,De qual animal vem o bacon?,Boi,Porco,Frango,Carneiro,B
 2,Ciência,"Ao nível do mar, a água ferve a quantos graus Celsius?",0,50,100,212,C
-2,Cultura geral,Quantos dígitos tem o número do CPF?,9,10,11,12,C
-3,Cultura geral,Quem comemora bodas de ouro está completando quantos anos de casamento?,25,50,60,75,B
-3,História,"Em 1888, quem assinou a Lei Áurea, que aboliu a escravidão no Brasil?",Princesa Isabel,Dom Pedro II,Dom João VI,Deodoro da Fonseca,A
-4,História,"Até a inauguração de Brasília, em 1960, qual cidade era a capital do Brasil?",Rio de Janeiro,São Paulo,Salvador,Ouro Preto,A
-4,Língua portuguesa,Qual é o coletivo de lobos?,Vara,Rebanho,Alcateia,Cardume,C
-5,Geografia,O arquipélago de Fernando de Noronha pertence a qual estado?,Ceará,Paraíba,Rio Grande do Norte,Pernambuco,D
-5,Esportes,"No tênis, os pontos de um game começam em 15 e 30. Qual é a contagem seguinte?",35,40,45,50,B
-6,Matemática e lógica,"Em algarismos romanos, quanto vale a letra D?",50,100,500,1000,C
-6,Tecnologia,"Até 2017, um tweet tinha limite de quantos caracteres?",100,140,280,500,B
-7,Ciência,Qual órgão do corpo humano produz a insulina?,Baço,Pâncreas,Fígado,Tireoide,B
-7,Geografia,Qual é a capital do Canadá?,Toronto,Vancouver,Montreal,Ottawa,D
-8,Ciência,Qual gás ocupa a maior parte do ar que respiramos?,Nitrogênio,Gás carbônico,Hidrogênio,Oxigênio,A
-8,Culinária,Qual queijo vai na receita tradicional do tiramisù?,Cream cheese,Ricota,Burrata,Mascarpone,D
-9,Matemática e lógica,Quantas peças tem um jogo de dominó tradicional com números de 0 a 6?,24,28,30,32,B
-9,Entretenimento,Em que ano aconteceu a primeira edição do Rock in Rio?,1981,1985,1988,1991,B
+2,Cultura geral,Quantos dígitos tem o número do CPF?,11,9,10,12,A
+2,Língua portuguesa,"Na palavra 'maçã', como se chama o sinal que vai sobre o último 'a'?",Acento agudo,Acento circunflexo,Til,Crase,C
+2,Entretenimento,"No seriado Chaves, com qual lanche o garoto do barril vive sonhando?",Pão com mortadela,Pão com ovo,Sanduíche de presunto,Pastel de carne,C
+2,Geografia,Qual é o maior oceano do mundo?,Atlântico,Índico,Ártico,Pacífico,D
+2,Matemática e lógica,Quanto é a metade de 150?,50,70,85,75,D
+2,História,Em que país ficam as pirâmides de Gizé?,Egito,México,Peru,Sudão,A
+2,Esportes,"Até 2022, quantas Copas do Mundo de futebol masculino o Brasil tinha vencido?",3,4,6,5,D
+2,Tecnologia,Qual tecla apaga o caractere à esquerda do cursor?,Delete,Enter,Shift,Backspace,D
+2,Culinária,"Além do queijo, qual é o ingrediente principal do pão de queijo?",Polvilho,Farinha de trigo,Fubá,Farinha de rosca,A
+2,Ciência,Quantos planetas tem o Sistema Solar?,7,9,10,8,D
+2,Cultura geral,"Quantas cartas tem um baralho comum, sem os curingas?",48,54,56,52,D
+2,Geografia,Qual é a capital da França?,Lyon,Marselha,Nice,Paris,D
+2,Entretenimento,"Na Turma da Mônica, qual personagem não gosta de tomar banho?",Cebolinha,Magali,Cascão,Chico Bento,C
+2,Língua portuguesa,Qual é o feminino de 'ator'?,Atora,Atoresa,Atrice,Atriz,D
+2,Matemática e lógica,Quantos centímetros tem um metro?,10,50,1000,100,D
+2,História,Qual povo construiu o Coliseu?,Romanos,Gregos,Egípcios,Persas,A
+2,Esportes,Ayrton Senna foi campeão em qual esporte?,Motovelocidade,Fórmula 1,Rali,Stock Car,B
+2,Culinária,"Além de leite condensado e manteiga, qual ingrediente vai no brigadeiro tradicional?",Coco ralado,Chocolate em pó,Amendoim,Café,B
+2,Tecnologia,Qual empresa criou o Windows?,Microsoft,Apple,Google,IBM,A
+2,Ciência,Qual é o maior animal do planeta?,Baleia-azul,Elefante-africano,Tubarão-baleia,Girafa,A
+2,Geografia,"Qual é o rio mais famoso da Amazônia, um dos maiores do mundo?",Rio São Francisco,Rio Paraná,Rio Tietê,Rio Amazonas,D
+2,Cultura geral,Em que mês se comemora o Dia das Crianças no Brasil?,Maio,Junho,Agosto,Outubro,D
+2,Entretenimento,Qual princesa perde o sapatinho de cristal no baile?,Branca de Neve,Cinderela,Bela,Aurora,B
+2,Língua portuguesa,Quantas letras tem o alfabeto da língua portuguesa?,23,24,25,26,D
+2,Matemática e lógica,Quanto é 15 + 27?,32,42,41,52,B
+2,Esportes,"Qual destes esportes é praticado num ringue, com luvas?",Boxe,Judô,Esgrima,Natação,A
+2,História,Em que ano os portugueses chegaram ao Brasil?,1492,1530,1600,1500,D
+2,Tecnologia,Qual aparelho é usado para mover o cursor na tela do computador?,Teclado,Monitor,Impressora,Mouse,D
+2,Culinária,Qual país é famoso por ter criado a pizza?,França,Grécia,Itália,Espanha,C
+3,Cultura geral,Quem comemora bodas de ouro está completando quantos anos de casamento?,25,60,75,50,D
+3,História,"Em 1888, quem assinou a Lei Áurea, que aboliu a escravidão no Brasil?",Dom Pedro II,Dom João VI,Princesa Isabel,Deodoro da Fonseca,C
+3,Geografia,"Gramado e Canela, destinos de frio e chocolate, ficam em qual estado?",Rio de Janeiro,Paraná,Santa Catarina,Rio Grande do Sul,D
+3,Tecnologia,Quem fundou a Microsoft ao lado de Paul Allen?,Steve Jobs,Elon Musk,Jeff Bezos,Bill Gates,D
+3,Esportes,Qual clube brasileiro tem o apelido de 'Peixe'?,Grêmio,Vasco,Sport,Santos,D
+3,Ciência,Qual gás as plantas absorvem do ar para fazer a fotossíntese?,Oxigênio,Gás carbônico,Nitrogênio,Hélio,B
+3,Ciência,Qual é o maior órgão do corpo humano?,Fígado,Intestino,Pele,Pulmão,C
+3,Matemática e lógica,Quantos segundos tem uma hora?,360,600,3.600,6.000,C
+3,Língua portuguesa,Qual destas palavras é um verbo?,Correr,Rápido,Mesa,Feliz,A
+3,Entretenimento,Quem é o melhor amigo do Bob Esponja?,Patrick,Lula Molusco,Sr. Siriguejo,Plankton,A
+3,Culinária,Qual prato brasileiro é feito com feijão preto e carnes de porco?,Moqueca,Feijoada,Vatapá,Baião de dois,B
+3,Geografia,Qual é a capital da Argentina?,Montevidéu,Santiago,Córdoba,Buenos Aires,D
+3,História,Quem foi o primeiro homem a pisar na Lua?,Buzz Aldrin,Yuri Gagarin,Michael Collins,Neil Armstrong,D
+3,Cultura geral,Como se chama o símbolo '@'?,Cerquilha,E comercial,Arroba,Asterisco,C
+3,Esportes,Em quantos tempos é dividida uma partida de futebol?,1,2,3,4,B
+3,Entretenimento,Qual banda britânica tinha John Lennon e Paul McCartney?,The Rolling Stones,Queen,The Beatles,Pink Floyd,C
+3,Tecnologia,Qual destes é um sistema operacional de celular?,Chrome,Excel,Photoshop,Android,D
+3,Matemática e lógica,Quanto é 25% de 200?,25,40,75,50,D
+3,Língua portuguesa,Qual é um sinônimo de 'contente'?,Triste,Bravo,Cansado,Alegre,D
+3,Culinária,Qual fruta é a matéria-prima do vinho?,Maçã,Cereja,Ameixa,Uva,D
+3,Ciência,Qual vitamina é famosa por estar presente na laranja?,Vitamina C,Vitamina A,Vitamina D,Vitamina K,A
+3,Geografia,Qual é o estado mais populoso do Brasil?,Minas Gerais,Rio de Janeiro,São Paulo,Bahia,C
+3,História,Quem proclamou a Independência do Brasil?,Dom Pedro II,Dom João VI,Dom Pedro I,Tiradentes,C
+3,Esportes,Qual seleção venceu a Copa do Mundo de 2014?,Argentina,Holanda,Brasil,Alemanha,D
+3,Cultura geral,Qual feriado nacional é comemorado em 21 de abril?,Tiradentes,Independência,Proclamação da República,Dia do Trabalho,A
+3,Entretenimento,Qual filme da Pixar é sobre brinquedos que ganham vida?,Carros,Monstros S.A.,Up,Toy Story,D
+3,Matemática e lógica,"Qual é o próximo número da sequência 2, 4, 8, 16...?",18,24,32,30,C
+3,Tecnologia,Qual site de vídeos pertence ao Google?,Vimeo,TikTok,Netflix,YouTube,D
+3,Culinária,Qual é o principal ingrediente da canjica (mungunzá)?,Arroz,Milho branco,Trigo,Aveia,B
+3,Língua portuguesa,Qual é o aumentativo de 'casa'?,Casinha,Casebre,Casal,Casarão,D
+4,História,"Até a inauguração de Brasília, em 1960, qual cidade era a capital do Brasil?",São Paulo,Salvador,Ouro Preto,Rio de Janeiro,D
+4,Ciência,Qual vitamina o corpo produz quando a pele toma sol?,Vitamina D,Vitamina C,Vitamina A,Vitamina B12,A
+4,Cultura geral,"No folclore brasileiro, qual personagem tem os pés virados para trás?",Saci,Boto-cor-de-rosa,Curupira,Mula sem cabeça,C
+4,Tecnologia,"Em 2006, o YouTube foi comprado por qual empresa?",Microsoft,Yahoo,Facebook,Google,D
+4,Entretenimento,"Na música 'Aquarela', de Toquinho, o que é fácil fazer com cinco ou seis retas?",Um barco a vela,Uma gaivota,Um castelo,Um guarda-chuva,C
+4,Língua portuguesa,Qual é o plural de 'cidadão'?,Cidadãos,Cidadães,Cidadões,Cidadãs,A
+4,Matemática e lógica,"Ana tem 10 anos e o irmão tem a metade da idade dela. Quando Ana tiver 20 anos, quantos anos terá o irmão?",10,15,12,20,B
+4,Língua portuguesa,Qual é o coletivo de lobos?,Vara,Rebanho,Cardume,Alcateia,D
+4,Geografia,Qual é a capital da Bahia?,Feira de Santana,Salvador,Recife,Ilhéus,B
+4,Esportes,Em qual país foi disputada a Copa do Mundo de 2014?,Rússia,África do Sul,Alemanha,Brasil,D
+4,Culinária,O sushi é um prato típico de qual país?,Japão,China,Coreia do Sul,Tailândia,A
+4,Tecnologia,O que significa a sigla 'www' nos endereços da internet?,World Wide Web,Web World Wide,World Web Window,Wide World Web,A
+4,História,Quem foi o primeiro presidente do Brasil?,Deodoro da Fonseca,Floriano Peixoto,Getúlio Vargas,Prudente de Morais,A
+4,Cultura geral,Quantos anos dura o mandato de um presidente no Brasil?,5,6,8,4,D
+4,Ciência,Qual é o material natural mais duro que existe?,Diamante,Rubi,Esmeralda,Granito,A
+4,Esportes,Quantos jogadores um time de vôlei tem em quadra?,5,6,7,11,B
+4,Entretenimento,Qual apresentadora ficou conhecida como 'Rainha dos Baixinhos'?,Angélica,Xuxa,Eliana,Mara Maravilha,B
+4,Geografia,Qual é o maior estado do Brasil em área?,Amazonas,Pará,Mato Grosso,Minas Gerais,A
+4,Matemática e lógica,Quanto é 12 ao quadrado?,144,122,124,164,A
+4,Tecnologia,"No Windows, qual atalho de teclado copia o que está selecionado?",Ctrl + V,Ctrl + X,Ctrl + C,Ctrl + Z,C
+4,Culinária,A tapioca é feita com qual ingrediente?,Farinha de trigo,Fubá,Goma de mandioca,Farinha de arroz,C
+4,História,Qual muro caiu em 1989?,Muralha da China,Muro de Berlim,Muro das Lamentações,Muralha de Adriano,B
+4,Ciência,Qual é o planeta mais próximo do Sol?,Mercúrio,Vênus,Marte,Terra,A
+4,Língua portuguesa,Qual destas palavras está escrita corretamente?,Excessão,Esceção,Exceção,Exeção,C
+4,Entretenimento,"Quem interpretou Jack no filme 'Titanic', de 1997?",Brad Pitt,Tom Cruise,Johnny Depp,Leonardo DiCaprio,D
+4,Esportes,Em qual esporte existe o 'home run'?,Críquete,Beisebol,Futebol americano,Hóquei,B
+4,Cultura geral,Qual é a moeda dos Estados Unidos?,Euro,Dólar,Libra,Peso,B
+4,Geografia,Qual país tem o formato de uma bota?,Portugal,Chile,Grécia,Itália,D
+4,Matemática e lógica,Um produto custa R$ 80 e está com 25% de desconto. Quanto você paga?,R$ 55,R$ 60,R$ 65,R$ 70,B
+4,Entretenimento,Qual personagem do Sítio do Picapau Amarelo é uma boneca de pano?,Narizinho,Cuca,Emília,Tia Nastácia,C
+5,Geografia,O arquipélago de Fernando de Noronha pertence a qual estado?,Pernambuco,Ceará,Paraíba,Rio Grande do Norte,A
+5,Esportes,"No tênis, os pontos de um game começam em 15 e 30. Qual é a contagem seguinte?",35,45,50,40,D
+5,Cultura geral,Quatro artistas do Renascimento deram nome às Tartarugas Ninja. Qual deles pintou o teto da Capela Sistina?,Donatello,Michelangelo,Rafael,Leonardo da Vinci,B
+5,Cultura geral,"Na bandeira do Brasil, de que cor é a faixa onde está escrito 'Ordem e Progresso'?",Amarela,Branca,Azul,Verde,B
+5,Língua portuguesa,Qual é a classe gramatical da palavra 'rapidamente'?,Adjetivo,Verbo,Advérbio,Substantivo,C
+5,Geografia,Qual rio atravessa a cidade de Paris?,Tâmisa,Danúbio,Reno,Sena,D
+5,História,Em que ano foi proclamada a República no Brasil?,1822,1888,1891,1889,D
+5,Ciência,Qual é a fórmula química da água?,CO₂,H₂O,O₂,HO,B
+5,Matemática e lógica,Quanto é 3/4 de 100?,34,75,70,80,B
+5,Entretenimento,Qual é o nome do protagonista da série 'Breaking Bad'?,Jesse Pinkman,Saul Goodman,Hank Schrader,Walter White,D
+5,Tecnologia,Quem fundou o Facebook?,Mark Zuckerberg,Jack Dorsey,Larry Page,Bill Gates,A
+5,Culinária,Qual bolinho baiano é feito de feijão-fradinho e frito no azeite de dendê?,Acarajé,Bolinho de chuva,Coxinha,Pastel,A
+5,Esportes,Qual jogador é conhecido como o 'Rei do Futebol'?,Garrincha,Zico,Maradona,Pelé,D
+5,Cultura geral,Qual destes NÃO é um dos sete pecados capitais?,Coragem,Gula,Inveja,Preguiça,A
+5,Ciência,Qual instrumento é usado para medir a temperatura?,Termômetro,Barômetro,Higrômetro,Anemômetro,A
+5,Língua portuguesa,Qual é o antônimo de 'generoso'?,Bondoso,Gentil,Avarento,Caridoso,C
+5,Geografia,Qual é a capital de Minas Gerais?,Uberlândia,Ouro Preto,Belo Horizonte,Juiz de Fora,C
+5,História,Quem escreveu a carta que relatou ao rei de Portugal a chegada ao Brasil?,Pero Vaz de Caminha,Pedro Álvares Cabral,Padre Anchieta,Américo Vespúcio,A
+5,Entretenimento,Qual é o nome do bruxo protagonista da série de livros de J.K. Rowling?,Harry Potter,Rony Weasley,Gandalf,Merlin,A
+5,Matemática e lógica,Quanto é 2 elevado a 5?,10,25,64,32,D
+5,Tecnologia,Qual empresa criou o videogame PlayStation?,Nintendo,Microsoft,Sony,Sega,C
+5,Culinária,O que significa uma massa cozida 'al dente'?,Bem mole,Crua,"Cozida, mas ainda firme",Cozida no molho,C
+5,Esportes,Quantos anéis tem o símbolo dos Jogos Olímpicos?,4,6,7,5,D
+5,Ciência,Qual planeta é famoso pelos seus anéis?,Júpiter,Urano,Saturno,Netuno,C
+5,Geografia,Em qual continente fica o deserto do Saara?,África,Ásia,Oceania,América,A
+5,História,Qual civilização construiu Machu Picchu?,Maias,Astecas,Olmecas,Incas,D
+5,Língua portuguesa,"Complete: 'Ontem, ela ___ ao cinema com as amigas.'",vai,irá,vá,foi,D
+5,Matemática e lógica,Quantos minutos há em 2 horas e meia?,120,150,130,250,B
+5,Entretenimento,Qual banda brasileira gravou a música 'Pais e Filhos'?,Titãs,Legião Urbana,Paralamas do Sucesso,Barão Vermelho,B
+5,Culinária,De qual fruto vem o chocolate?,Café,Cacau,Baunilha,Guaraná,B
+6,Matemática e lógica,"Em algarismos romanos, quanto vale a letra D?",50,100,1.000,500,D
+6,Entretenimento,"No filme 'Cidade de Deus', qual é o apelido do narrador, o garoto que quer ser fotógrafo?",Cabeleira,Bené,Buscapé,Dadinho,C
+6,Entretenimento,Sandy e Junior são filhos de qual cantor sertanejo?,Leonardo,Zezé Di Camargo,Chitãozinho,Xororó,D
+6,Ciência,Qual estrela fica a cerca de 150 milhões de quilômetros da Terra?,Sirius,Sol,Estrela Polar,Proxima Centauri,B
+6,História,"Tiradentes, homenageado no feriado de 21 de abril, participou de qual movimento?",Inconfidência Mineira,Guerra de Canudos,Revolução Farroupilha,Conjuração Baiana,A
+6,Esportes,Guga foi três vezes campeão de qual torneio de tênis?,Wimbledon,US Open,Australian Open,Roland Garros,D
+6,Tecnologia,"Até 2017, um tweet tinha limite de quantos caracteres?",140,100,280,500,A
+6,Culinária,O pato no tucupi é um prato típico de qual estado?,Amazonas,Pará,Maranhão,Bahia,B
+6,Cultura geral,Em que ano começou o século XXI?,1999,2001,2000,2010,B
+6,História,Qual era a moeda do Brasil imediatamente antes do Real?,Cruzeiro Real,Cruzado,Cruzeiro,Cruzado Novo,A
+6,Geografia,Qual é o ponto mais alto do Brasil?,Pico da Neblina,Pico da Bandeira,Monte Roraima,Pico das Agulhas Negras,A
+6,Língua portuguesa,Qual frase está correta segundo a norma culta?,Fazem dois anos que não o vejo.,Fazem dois anos que não lhe vejo.,Faz dois anos que não lhe vejo.,Faz dois anos que não o vejo.,D
+6,Ciência,Quantos ossos tem o corpo humano adulto?,186,206,212,256,B
+6,Esportes,Quantos minutos dura o tempo regulamentar de uma partida de basquete da NBA?,40,60,90,48,D
+6,Tecnologia,Qual linguagem é usada para estruturar o conteúdo das páginas da web?,HTML,Python,SQL,C++,A
+6,Matemática e lógica,Qual é o próximo número primo depois do 7?,8,11,9,13,B
+6,Cultura geral,Como se chama a lei máxima de um país?,Código Civil,Constituição,Estatuto,Decreto,B
+6,Entretenimento,Qual é o nome do leão protagonista de 'O Rei Leão'?,Mufasa,Simba,Scar,Nala,B
+6,Culinária,Qual é o ingrediente principal do homus?,Lentilha,Grão-de-bico,Ervilha,Feijão-branco,B
+6,História,Qual guerra terminou em 1945?,Primeira Guerra Mundial,Segunda Guerra Mundial,Guerra Fria,Guerra do Vietnã,B
+6,Língua portuguesa,Qual destas palavras está escrita de acordo com a ortografia atual?,Idéia,Vôo,Lingüiça,Ideia,D
+6,Geografia,Qual país é conhecido como a 'Terra do Sol Nascente'?,China,Coreia do Sul,Japão,Tailândia,C
+6,Ciência,Qual metal fica líquido em temperatura ambiente?,Chumbo,Alumínio,Estanho,Mercúrio,D
+6,Esportes,Quantos jogadores um time de basquete tem em quadra?,4,6,7,5,D
+6,Tecnologia,Qual era o nome do mensageiro instantâneo da Microsoft muito popular nos anos 2000?,MSN Messenger,ICQ,Skype,Orkut,A
+6,Matemática e lógica,Um carro anda a 60 km/h. Quantos quilômetros ele percorre em 2 horas e meia?,120 km,130 km,180 km,150 km,D
+6,Cultura geral,Qual país deu a Estátua da Liberdade de presente aos Estados Unidos?,Inglaterra,Espanha,França,Itália,C
+6,Entretenimento,Qual cantor ficou conhecido como o 'Rei do Pop'?,Elvis Presley,Michael Jackson,Prince,Freddie Mercury,B
+6,Culinária,O strogonoff tem origem em qual país?,França,Alemanha,Rússia,Hungria,C
+6,Geografia,Qual é a capital do Japão?,Quioto,Tóquio,Osaka,Hiroshima,B
+7,Esportes,Ayrton Senna foi três vezes campeão mundial de Fórmula 1. Por qual equipe ele ganhou os três títulos?,Ferrari,Williams,McLaren,Lotus,C
+7,Cultura geral,"Em 2015, a foto de um vestido dividiu a internet. Quais eram as cores reais do vestido?",Azul e dourado,Branco e dourado,Branco e preto,Azul e preto,D
+7,Ciência,Qual órgão do corpo humano produz a insulina?,Baço,Fígado,Tireoide,Pâncreas,D
+7,Culinária,Qual é o ingrediente principal da massa do acarajé?,Grão-de-bico,Milho,Mandioca,Feijão-fradinho,D
+7,Geografia,Qual é a capital do Canadá?,Toronto,Vancouver,Ottawa,Montreal,C
+7,Geografia,O dragão-de-komodo vive na natureza em qual país?,Filipinas,Madagascar,Austrália,Indonésia,D
+7,Matemática e lógica,Um tijolo pesa 1 kg mais meio tijolo. Quanto pesa o tijolo inteiro?,1 kg,2 kg,"1,5 kg",3 kg,B
+7,Cultura geral,Qual é a moeda oficial da Suíça?,Euro,Marco,Franco,Coroa,C
+7,História,Qual presidente construiu Brasília?,Getúlio Vargas,Jânio Quadros,João Goulart,Juscelino Kubitschek,D
+7,Língua portuguesa,Qual é o coletivo de abelhas?,Cardume,Manada,Bando,Enxame,D
+7,Tecnologia,O que significa a sigla 'PDF'?,Portable Document Format,Printable Data File,Public Document Format,Personal Digital File,A
+7,Entretenimento,Quem dirigiu os filmes 'Tubarão' e 'E.T. – O Extraterrestre'?,George Lucas,James Cameron,Steven Spielberg,Martin Scorsese,C
+7,Esportes,Em qual cidade foram realizados os Jogos Olímpicos de 2012?,Londres,Pequim,Rio de Janeiro,Atenas,A
+7,Ciência,Qual é a fórmula química do sal de cozinha?,KCl,NaCl,NaOH,CaCO₃,B
+7,História,Qual civilização antiga criou os Jogos Olímpicos?,Romanos,Gregos,Egípcios,Persas,B
+7,Geografia,Qual é o maior deserto quente do mundo?,Saara,Kalahari,Atacama,Gobi,A
+7,Matemática e lógica,Quanto somam os ângulos internos de um triângulo?,180°,90°,270°,360°,A
+7,Língua portuguesa,Qual figura de linguagem aparece em 'Ele é um leão no trabalho'?,Hipérbole,Ironia,Metonímia,Metáfora,D
+7,Culinária,"Na cozinha, o que significa 'mise en place'?",Decorar o prato,Cozinhar em fogo baixo,Separar e organizar os ingredientes antes de cozinhar,Servir a sobremesa,C
+7,Entretenimento,Qual é o verdadeiro nome do Homem-Aranha?,Bruce Wayne,Clark Kent,Tony Stark,Peter Parker,D
+7,Tecnologia,"Qual rede social, popular no Brasil nos anos 2000, tinha 'scraps' e 'comunidades'?",MySpace,Orkut,Fotolog,MSN,B
+7,Cultura geral,Quem pintou o quadro 'Guernica'?,Pablo Picasso,Salvador Dalí,Joan Miró,Francisco de Goya,A
+7,História,Em que ano o ser humano pisou na Lua pela primeira vez?,1961,1965,1969,1972,C
+7,Esportes,"Qual seleção venceu a primeira Copa do Mundo, em 1930?",Brasil,Uruguai,Itália,Argentina,B
+7,Ciência,Qual é a velocidade aproximada da luz no vácuo?,300 km/s,30 mil km/s,300 mil km/s,3 milhões de km/s,C
+7,Matemática e lógica,Qual é a raiz quadrada de 169?,12,13,14,17,B
+7,Entretenimento,Qual destes personagens NÃO faz parte da Turma da Mônica?,Menino Maluquinho,Cebolinha,Magali,Franjinha,A
+7,Língua portuguesa,Complete com a forma correta: 'Ele é um homem ___.',mal,maus,mau,males,C
+7,Geografia,Qual é a capital do Peru?,Quito,Lima,Bogotá,La Paz,B
+7,Culinária,Qual massa italiana tem formato de gravatinha?,Penne,Fusilli,Farfalle,Rigatoni,C
+8,Língua portuguesa,'Passei as férias lendo Machado de Assis.' Qual figura de linguagem aparece nessa frase?,Metáfora,Hipérbole,Metonímia,Catacrese,C
+8,Ciência,Qual gás ocupa a maior parte do ar que respiramos?,Gás carbônico,Nitrogênio,Hidrogênio,Oxigênio,B
+8,Culinária,Qual queijo vai na receita tradicional do tiramisù?,Mascarpone,Cream cheese,Ricota,Burrata,A
+8,Entretenimento,"No carnaval do Rio, qual escola de samba tem a águia como símbolo?",Mangueira,Beija-Flor,Portela,Salgueiro,C
+8,Entretenimento,'Garota de Ipanema' tem música de Tom Jobim. Quem escreveu a letra?,Vinícius de Moraes,Chico Buarque,Paulinho da Viola,João Gilberto,A
+8,Tecnologia,Quem é considerado o criador da World Wide Web?,Bill Gates,Steve Jobs,Alan Turing,Tim Berners-Lee,D
+8,Geografia,Qual é a capital da Austrália?,Sydney,Camberra,Melbourne,Perth,B
+8,História,"Qual presidente brasileiro cometeu suicídio em 1954, no Palácio do Catete?",Getúlio Vargas,Juscelino Kubitschek,Café Filho,Eurico Gaspar Dutra,A
+8,Esportes,Em qual país surgiu o judô?,Japão,China,Coreia do Sul,Brasil,A
+8,Matemática e lógica,Qual é o valor de π (pi) arredondado para duas casas decimais?,"3,12","3,16","3,14","3,41",C
+8,Cultura geral,Qual é a língua com mais falantes nativos no mundo?,Inglês,Mandarim,Espanhol,Hindi,B
+8,Ciência,Qual é a unidade de medida da corrente elétrica?,Ampère,Volt,Watt,Ohm,A
+8,Geografia,Qual é o rio mais longo que corre inteiramente em território brasileiro?,Tietê,Araguaia,São Francisco,Parnaíba,C
+8,Culinária,Qual é o ingrediente principal do babaganuche?,Grão-de-bico,Abobrinha,Berinjela,Pimentão,C
+8,História,Qual cidade foi atingida pela primeira bomba atômica usada em guerra?,Hiroshima,Nagasaki,Tóquio,Osaka,A
+8,Língua portuguesa,"Em 'Os alunos chegaram cedo', qual é o sujeito?",Cedo,Chegaram,Os alunos,Sujeito oculto,C
+8,Tecnologia,O que significa a sigla 'RAM'?,Read And Modify,Rapid Access Module,Random Access Memory,Real Active Memory,C
+8,Entretenimento,Quem escreveu 'O Senhor dos Anéis'?,C.S. Lewis,J.R.R. Tolkien,George R.R. Martin,J.K. Rowling,B
+8,Matemática e lógica,"Três pedreiros constroem um muro em 6 dias. Em quantos dias seis pedreiros, no mesmo ritmo, constroem o mesmo muro?",2,6,3,12,C
+8,Cultura geral,Em qual museu fica a Mona Lisa?,Prado,Uffizi,Louvre,Museu Britânico,C
+8,Esportes,Quem foi o primeiro brasileiro campeão mundial de Fórmula 1?,Emerson Fittipaldi,Nelson Piquet,Ayrton Senna,Rubens Barrichello,A
+8,Ciência,Quantos cromossomos tem uma célula humana comum?,46,23,44,48,A
+8,Geografia,Qual é a capital da Turquia?,Istambul,Esmirna,Antália,Ancara,D
+8,História,Qual cidade era a capital do Império Bizantino?,Roma,Atenas,Constantinopla,Alexandria,C
+8,Culinária,O queijo gorgonzola é originário de qual país?,França,Suíça,Holanda,Itália,D
+8,Língua portuguesa,Qual é o antônimo de 'efêmero'?,Duradouro,Passageiro,Breve,Fugaz,A
+8,Matemática e lógica,Quantos zeros tem o número um milhão?,6,5,7,9,A
+8,Entretenimento,Qual é a nacionalidade da banda ABBA?,Sueca,Norueguesa,Dinamarquesa,Holandesa,A
+8,Tecnologia,"Para qual console foi lançado o primeiro 'Super Mario Bros.', em 1985?",Atari 2600,NES (Nintendinho),Game Boy,Super Nintendo,B
+8,Cultura geral,Quantas estrelas tem a bandeira do Brasil?,27,21,22,26,A
+9,Cultura geral,"No calendário brasileiro, em que dia se comemora o Dia dos Povos Indígenas?",21 de abril,19 de novembro,19 de abril,22 de abril,C
+9,Cultura geral,"A Lego, dos bloquinhos de montar, é uma empresa de qual país?",Dinamarca,Alemanha,Holanda,Suécia,A
+9,Entretenimento,Em que ano aconteceu a primeira edição do Rock in Rio?,1985,1981,1988,1991,A
+9,Ciência,"A camada de ozônio, que filtra os raios ultravioleta do Sol, fica em qual região da atmosfera?",Mesosfera,Termosfera,Estratosfera,Troposfera,C
+9,Língua portuguesa,"Qual forma do verbo 'ver' completa a frase? 'Quando eu ___ você na rua, eu aceno.'",ver,vier,vir,visse,C
+9,Ciência,Um eclipse solar só acontece em qual fase da Lua?,Quarto minguante,Lua cheia,Quarto crescente,Lua nova,D
+9,Matemática e lógica,"Quantas peças tem um jogo de dominó tradicional, com números de 0 a 6?",28,24,30,32,A
+9,Geografia,Qual estado brasileiro tem o maior número de municípios?,Bahia,São Paulo,Rio Grande do Sul,Minas Gerais,D
+9,Geografia,Qual é a capital de Rondônia?,Boa Vista,Rio Branco,Porto Velho,Macapá,C
+9,Entretenimento,"No primeiro filme 'Esqueceram de Mim', a família viaja para passar o Natal em qual cidade?",Nova York,Paris,Chicago,Miami,B
+9,Tecnologia,O primeiro vídeo do YouTube foi gravado num zoológico. O cofundador do site aparece na frente de quais animais?,Gorilas,Leões,Girafas,Elefantes,D
+9,Culinária,"O barreado, carne cozida por horas numa panela de barro lacrada, é prato típico do litoral de qual estado?",Santa Catarina,Bahia,Espírito Santo,Paraná,D
+9,Língua portuguesa,Qual é o sujeito da oração 'Choveu muito ontem'?,Inexistente,Simples,Oculto,Indeterminado,A
+9,Culinária,Qual especiaria dá a cor amarela e o sabor ao tradicional risoto à milanesa?,Cúrcuma,Páprica,Açafrão,Urucum,C
+9,História,"Em que ano começou a Revolução Francesa, com a queda da Bastilha?",1776,1815,1789,1848,C
+9,Esportes,Quantos títulos mundiais de Fórmula 1 Ayrton Senna conquistou?,2,4,5,3,D
+9,História,Quem foi o último imperador do Brasil?,Dom Pedro I,Dom João VI,Dom Pedro II,Dom Miguel,C
+9,Tecnologia,Qual linguagem de programação tem uma cobra no logotipo e no nome?,Java,Ruby,Python,Rust,C
+9,Matemática e lógica,Quanto é 15% de 240?,36,24,32,40,A
+9,Esportes,Em que ano o Brasil conquistou seu primeiro título mundial de futebol?,1950,1962,1970,1958,D
+9,Ciência,Qual elemento químico tem o símbolo 'Fe'?,Ferro,Flúor,Fósforo,Férmio,A
+9,Geografia,Qual é a capital da Nova Zelândia?,Auckland,Christchurch,Wellington,Sydney,C
+9,Entretenimento,"Qual filme brasileiro de 1998, estrelado por Fernanda Montenegro, foi indicado ao Oscar?",Cidade de Deus,O Quatrilho,Central do Brasil,Carandiru,C
+9,Cultura geral,Quem comemora bodas de prata está completando quantos anos de casamento?,10,20,25,30,C
+9,Língua portuguesa,O que significa 'ratificar'?,Confirmar,Corrigir,Anular,Rasurar,A
+9,Matemática e lógica,Qual é o menor número primo?,0,1,2,3,C
+9,Tecnologia,Em que ano foi lançado o primeiro iPhone?,2005,2008,2010,2007,D
+9,Esportes,Em qual esporte se disputa a Stanley Cup?,Beisebol,Golfe,Hóquei no gelo,Futebol americano,C
+9,Culinária,O ceviche é um prato típico de qual país?,Peru,México,Chile,Espanha,A
+9,História,A tumba de qual faraó foi descoberta quase intacta em 1922?,Ramsés II,Quéops,Tutancâmon,Akhenaton,C
+10,Cultura geral,O Prêmio Nobel da Paz é entregue em qual cidade?,Estocolmo,Oslo,Genebra,Copenhague,B
+10,História,"Quem é o autor do Plano Piloto de Brasília, o projeto urbanístico da capital?",Lúcio Costa,Oscar Niemeyer,Burle Marx,Juscelino Kubitschek,A
 10,História,Quem foi o primeiro imperador de Roma?,Augusto,Rômulo,Júlio César,Nero,A
-10,História,"Quem é o autor do Plano Piloto de Brasília, o projeto urbanístico da capital?",Oscar Niemeyer,Lúcio Costa,Burle Marx,Juscelino Kubitschek,B
-11,Geografia,Qual estado brasileiro faz divisa com o maior número de outros estados?,Mato Grosso,Bahia,Minas Gerais,Goiás,B
+10,Ciência,Qual destes animais é o parente mais próximo do peixe-boi?,Golfinho,Elefante,Hipopótamo,Foca,B
+10,Geografia,O Parque Nacional da Chapada dos Veadeiros fica em qual estado?,Goiás,Tocantins,Bahia,Mato Grosso,A
+10,Esportes,Quem era o capitão da seleção brasileira campeã da Copa do Mundo de 1970?,Carlos Alberto Torres,Rivellino,Gérson,Pelé,A
+10,Ciência,Qual planeta do Sistema Solar tem a superfície mais quente?,Vênus,Marte,Júpiter,Mercúrio,A
+10,Cultura geral,"O quadro 'Abaporu', de Tarsila do Amaral, pertence ao acervo de um museu de qual cidade?",Paris,Buenos Aires,São Paulo,Nova York,B
+10,Geografia,Qual é a capital do Marrocos?,Fez,Marrakech,Rabat,Casablanca,C
+10,Língua portuguesa,Qual figura de linguagem aparece em 'Ele partiu desta para melhor'?,Hipérbole,Ironia,Eufemismo,Pleonasmo,C
+10,Tecnologia,O que significa a sigla 'HTTP'?,Hypertext Transfer Protocol,High Transfer Text Protocol,Hyperlink Text Transfer Program,Home Text Transfer Protocol,A
+10,Matemática e lógica,Quantos segundos há em um dia?,36.000,72.000,84.600,86.400,D
+10,Entretenimento,Qual filme ganhou o Oscar de Melhor Filme na cerimônia de 2020?,1917,Parasita,Coringa,Era Uma Vez em... Hollywood,B
+10,Culinária,O queijo feta é originário de qual país?,Turquia,Itália,Grécia,Chipre,C
+10,Esportes,Qual atleta tem o maior número de medalhas de ouro olímpicas da história?,Usain Bolt,Carl Lewis,Larissa Latynina,Michael Phelps,D
+10,História,Qual tratado de 1494 dividiu as terras descobertas entre Portugal e Espanha?,Tratado de Madri,Tratado de Versalhes,Tratado de Utrecht,Tratado de Tordesilhas,D
+10,Geografia,Qual é o lago mais profundo do mundo?,Titicaca,Superior,Tanganica,Baikal,D
+10,Ciência,Qual cientista formulou as três leis do movimento?,Galileu Galilei,Isaac Newton,Albert Einstein,Johannes Kepler,B
+10,Língua portuguesa,Qual destas palavras tem origem no tupi?,Alface,Sofá,Chocolate,Abacaxi,D
+10,Entretenimento,"Qual compositor escreveu a Nona Sinfonia, com a 'Ode à Alegria'?",Mozart,Beethoven,Bach,Chopin,B
+10,Matemática e lógica,Como se escreve 1990 em algarismos romanos?,MXM,MCMXC,MCMLXL,MDCCCXC,B
+10,Tecnologia,Quem criou o núcleo (kernel) do sistema Linux?,Richard Stallman,Linus Torvalds,Bill Gates,Dennis Ritchie,B
+10,Cultura geral,Em qual cidade fica a sede da ONU?,Nova York,Genebra,Bruxelas,Washington,A
+10,Culinária,Qual destas especiarias é a mais cara do mundo por peso?,Baunilha,Canela,Cardamomo,Açafrão,D
+10,Esportes,Em qual país foi inventado o vôlei?,Japão,Brasil,Estados Unidos,Rússia,C
+10,Geografia,Qual é o menor estado brasileiro em área?,Alagoas,Sergipe,Espírito Santo,Rio de Janeiro,B
+10,História,"O Dia da Consciência Negra, 20 de novembro, homenageia qual líder do Quilombo dos Palmares?",Ganga Zumba,Zumbi,Chico Rei,João Cândido,B
+10,Ciência,Qual é o osso mais longo do corpo humano?,Fêmur,Tíbia,Úmero,Fíbula,A
+10,Língua portuguesa,Qual destas palavras é proparoxítona?,Lâmpada,Café,Cadeira,Sofá,A
+10,Matemática e lógica,"Quando um relógio marca exatamente 3 horas, qual é o ângulo entre os ponteiros?",45°,60°,90°,120°,C
+11,Esportes,"O gol festejado como o milésimo de Pelé saiu de pênalti, no Maracanã. Qual clube levou esse gol?",Botafogo,Fluminense,Flamengo,Vasco,D
+11,Geografia,Qual estado brasileiro faz divisa com o maior número de outros estados?,Mato Grosso,Minas Gerais,Goiás,Bahia,D
+11,História,Em que ano começou a Primeira Guerra Mundial?,1912,1916,1914,1918,C
+11,Ciência,"Qual planeta tem o dia mais longo, ou seja, a rotação mais lenta?",Mercúrio,Marte,Vênus,Netuno,C
+11,Entretenimento,"Quem dirigiu o filme 'Cidade de Deus', de 2002?",Walter Salles,Fernando Meirelles,José Padilha,Hector Babenco,B
+11,Língua portuguesa,Como se chama uma coleção de quadros?,Pinacoteca,Biblioteca,Discoteca,Hemeroteca,A
+11,Matemática e lógica,Qual é a soma de todos os números inteiros de 1 a 100?,5.000,5.050,5.100,10.100,B
+11,Tecnologia,Em que ano o Google foi fundado?,1998,1996,2000,2004,A
+11,Culinária,O pastel de nata é um doce típico de qual país?,Espanha,França,Portugal,Brasil,C
+11,Cultura geral,"No Tribunal do Júri brasileiro, quantos jurados formam o Conselho de Sentença?",5,9,7,12,C
+11,Geografia,Qual é a montanha mais alta da África?,Monte Quênia,Monte Toubkal,Kilimanjaro,Ruwenzori,C
+11,Ciência,Qual é o símbolo químico do ouro?,Au,Ag,Or,Go,A
+11,Esportes,"Até 2024, qual tenista tinha mais títulos de Grand Slam no masculino?",Novak Djokovic,Rafael Nadal,Roger Federer,Pete Sampras,A
+11,História,"Qual presidente brasileiro renunciou em 1961, poucos meses após tomar posse?",João Goulart,Jânio Quadros,Juscelino Kubitschek,Café Filho,B
+11,Entretenimento,"Quem compôs e gravou a música 'Construção', de 1971?",Caetano Veloso,Gilberto Gil,Milton Nascimento,Chico Buarque,D
+11,Língua portuguesa,O que significa 'idiossincrasia'?,Característica própria de uma pessoa,Falta de inteligência,Medo de lugares altos,Repetição de ideias,A
+11,Matemática e lógica,Quantas arestas tem um cubo?,6,12,8,24,B
+11,Tecnologia,Qual era o nome do buscador que deu origem ao Google?,PageRank,BackRub,Googol,Searchify,B
+11,Culinária,O que é o 'tutu' da culinária mineira?,Doce de leite com queijo,Bolinho de mandioca,Arroz com pequi,Feijão engrossado com farinha,D
+11,Cultura geral,O que estuda a numismática?,Selos,Números,Moedas e medalhas,Rochas,C
+11,Geografia,Qual é a capital do Cazaquistão?,Almaty,Astana,Tashkent,Bishkek,B
+11,Ciência,Como se chama a partícula do núcleo do átomo que não tem carga elétrica?,Próton,Elétron,Nêutron,Pósitron,C
+11,História,Qual cidade foi a primeira capital do Brasil?,Recife,São Paulo,Salvador,Olinda,C
+11,Esportes,Em que ano foram disputados os primeiros Jogos Olímpicos da era moderna?,1888,1896,1900,1912,B
+11,Entretenimento,Quem compôs 'Asa Branca' em parceria com Humberto Teixeira?,Dominguinhos,Jackson do Pandeiro,Luiz Gonzaga,Gonzaguinha,C
+11,Cultura geral,Em qual cidade fica o Taj Mahal?,Nova Délhi,Mumbai,Agra,Jaipur,C
+11,Matemática e lógica,"Se hoje é segunda-feira, que dia da semana será daqui a 100 dias?",Terça-feira,Quinta-feira,Sexta-feira,Quarta-feira,D
+11,Tecnologia,O que significa a sigla 'CPU'?,Computer Personal Unit,Central Program Utility,Core Processing Unit,Central Processing Unit,D
+11,Culinária,O goulash é um prato típico de qual país?,Áustria,Polônia,República Tcheca,Hungria,D
+11,Língua portuguesa,Qual é o plural de 'qualquer'?,Qualqueres,Quaisqueres,Quaisquer,Qualquers,C
 12,Cultura geral,A estátua do Cristo Redentor é revestida por um mosaico de qual pedra?,Calcário,Pedra-sabão,Mármore de Carrara,Granito,B
-13,Ciência,"Einstein ganhou o Nobel de Física, mas não pela relatividade. Qual descoberta o prêmio destacou?",Efeito fotoelétrico,Radioatividade,Buracos negros,Energia nuclear,A
-14,Esportes,"Dos cinco anéis olímpicos, três ficam na fileira de cima. Qual é a cor do anel do meio dessa fileira?",Azul,Amarelo,Vermelho,Preto,D
-15,História,"Nas moedas de centavos do Real lançadas em 1998, quem aparece na moeda de 50 centavos?",Deodoro da Fonseca,Barão do Rio Branco,Dom Pedro I,Tiradentes,B
+12,Ciência,Qual é o elemento químico mais abundante no universo?,Hélio,Hidrogênio,Oxigênio,Carbono,B
+12,História,"Em que ano o Brasil declarou guerra à Alemanha, na Segunda Guerra Mundial?",1939,1941,1944,1942,D
+12,Geografia,Qual é o ponto extremo norte do Brasil?,Oiapoque,Monte Caburaí,Pico da Neblina,Monte Roraima,B
+12,Esportes,Quem era o técnico da seleção brasileira campeã da Copa de 2002?,Carlos Alberto Parreira,Zagallo,Vanderlei Luxemburgo,Luiz Felipe Scolari,D
+12,Entretenimento,Em que país nasceu Carmen Miranda?,Portugal,Brasil,Espanha,Argentina,A
+12,Língua portuguesa,Qual figura de linguagem aparece em 'subir para cima'?,Eufemismo,Elipse,Pleonasmo,Hipérbato,C
+12,Matemática e lógica,Quantos números primos existem entre 1 e 20?,7,9,10,8,D
+12,Tecnologia,Qual matemática é considerada a primeira programadora da história?,Ada Lovelace,Grace Hopper,Marie Curie,Hedy Lamarr,A
+12,Culinária,"Qual molho francês é feito com gemas, manteiga e suco de limão?",Bechamel,Holandês,Bérnaise,Velouté,B
+12,Ciência,Qual vitamina é essencial para a coagulação do sangue?,Vitamina K,Vitamina A,Vitamina C,Vitamina E,A
+12,História,"Como ficou conhecida a revolta de 1904, no Rio de Janeiro, contra a vacinação obrigatória?",Revolta da Chibata,Guerra de Canudos,Revolta da Vacina,Revolta dos Malês,C
+12,Geografia,Qual é a capital do Tocantins?,Araguaína,Gurupi,Palmas,Porto Nacional,C
+12,Esportes,Quantos buracos tem um campo de golfe oficial?,9,12,18,21,C
+12,Entretenimento,Qual destes filmes foi dirigido por Alfred Hitchcock?,O Iluminado,Psicose,Tubarão,O Exorcista,B
+12,Cultura geral,Qual destes livros foi escrito por Graciliano Ramos?,Vidas Secas,Grande Sertão: Veredas,O Cortiço,Capitães da Areia,A
+12,Língua portuguesa,O que significa a expressão latina 'carpe diem'?,Aproveite o dia,Tudo passa,Conhece-te a ti mesmo,"Vim, vi e venci",A
+12,Matemática e lógica,Quanto é 0! (zero fatorial)?,0,1,Indefinido,Infinito,B
+12,Tecnologia,Qual destes programas NÃO é um navegador de internet?,Firefox,Opera,Thunderbird,Safari,C
+12,Culinária,Qual é o principal ingrediente do pesto tradicional?,Manjericão,Salsinha,Coentro,Rúcula,A
+12,Ciência,Quantos corações tem um polvo?,1,2,8,3,D
+12,História,Qual foi o primeiro nome dado ao Brasil pelos portugueses?,Terra de Santa Cruz,Pindorama,Terra Brasilis,Ilha de Vera Cruz,D
+12,Geografia,Qual é o país mais populoso da África?,Egito,Nigéria,Etiópia,África do Sul,B
+12,Esportes,"Até 2023, qual país tinha vencido mais Copas do Mundo de futebol feminino?",Estados Unidos,Alemanha,Noruega,Japão,A
+12,Entretenimento,Quem escreveu 'Cem Anos de Solidão'?,Gabriel García Márquez,Jorge Luis Borges,Pablo Neruda,Mario Vargas Llosa,A
+12,Cultura geral,Qual foi o primeiro satélite artificial lançado ao espaço?,Explorer 1,Sputnik 1,Vostok 1,Apollo 1,B
+12,Matemática e lógica,"Qual é o próximo número da sequência 1, 1, 2, 3, 5, 8, 13...?",18,20,26,21,D
+12,Tecnologia,Em que ano foi lançado o Orkut?,2002,2006,2004,2008,C
+12,Culinária,A cachaça é produzida a partir de quê?,Melaço de beterraba,Mandioca,Caldo de cana fermentado,Milho,C
+12,Língua portuguesa,Em qual tempo verbal está a forma 'eu cantara'?,Pretérito perfeito,Pretérito imperfeito,Pretérito mais-que-perfeito,Futuro do pretérito,C
+13,Ciência,"Einstein ganhou o Nobel de Física, mas não pela teoria da relatividade. Qual descoberta o prêmio destacou?",Efeito fotoelétrico,Radioatividade,Buracos negros,Energia nuclear,A
+13,Entretenimento,O filme 'Tropa de Elite' ganhou o prêmio principal de qual festival de cinema?,Veneza,Berlim,Cannes,Sundance,B
+13,Geografia,Qual é a capital do Butão?,Katmandu,Thimphu,Daca,Lhasa,B
+13,História,"Quem foi eleito presidente em 1985, no fim da ditadura, mas morreu antes de tomar posse?",José Sarney,Ulysses Guimarães,Tancredo Neves,Fernando Collor,C
+13,Esportes,"Na final da Copa de 1994, decidida nos pênaltis, qual jogador italiano chutou a última cobrança por cima do gol?",Franco Baresi,Paolo Maldini,Roberto Baggio,Daniele Massaro,C
+13,Cultura geral,Qual instrumento de cordas indiano foi popularizado no Ocidente por Ravi Shankar?,Alaúde,Bandolim,Cítara,Balalaica,C
+13,Língua portuguesa,De qual língua vem a palavra 'xícara'?,Árabe,Tupi,Náuatle (dos astecas),Latim,C
+13,Matemática e lógica,Quantos anagramas tem a palavra 'AMOR'?,4,24,12,16,B
+13,Tecnologia,Qual sistema operacional da Microsoft veio antes do Windows?,Unix,CP/M,OS/2,MS-DOS,D
+13,Culinária,"Qual queijo francês, feito com leite de ovelha, é maturado em cavernas?",Brie,Roquefort,Camembert,Comté,B
+13,Ciência,Como se chama a passagem direta do estado sólido para o gasoso?,Sublimação,Evaporação,Condensação,Fusão,A
+13,História,Em que ano a família real portuguesa chegou ao Brasil?,1807,1815,1822,1808,D
+13,Geografia,Qual é o maior país do mundo sem saída para o mar?,Mongólia,Bolívia,Chade,Cazaquistão,D
+13,Esportes,Em que ano foi disputado o primeiro Campeonato Mundial de Fórmula 1?,1946,1955,1950,1960,C
+13,Entretenimento,Qual é o nome do personagem de Wagner Moura em 'Tropa de Elite'?,Capitão Matias,Capitão Nascimento,Coronel Fábio,Capitão Neto,B
+13,Cultura geral,Quantos anos dura o mandato de um senador no Brasil?,8,4,6,10,A
+13,Língua portuguesa,Qual destas palavras se escreve SEM hífen pela ortografia atual?,Anti-inflamatório,Autoestima,Micro-ondas,Bem-vindo,B
+13,Matemática e lógica,Qual é o maior número de três algarismos divisível por 7?,987,997,994,999,C
+13,Tecnologia,"Em que ano o primeiro e-mail foi enviado, por Ray Tomlinson?",1965,1971,1983,1991,B
+13,Culinária,O que é 'escargot'?,Lula,Caracol,Ostra,Mexilhão,B
+13,Ciência,"Qual planeta tem Ganimedes, a maior lua do Sistema Solar?",Júpiter,Saturno,Netuno,Urano,A
+13,História,Qual civilização desenvolveu a escrita cuneiforme?,Sumérios,Egípcios,Fenícios,Hititas,A
+13,Geografia,Qual é o rio mais longo da Europa?,Volga,Danúbio,Reno,Dniepre,A
+13,Esportes,Quantos pontos vale um touchdown no futebol americano?,2,3,6,7,C
+13,Entretenimento,Qual foi o primeiro longa-metragem de animação da Disney?,Branca de Neve e os Sete Anões,Pinóquio,Fantasia,Dumbo,A
+13,Cultura geral,"Qual cidade foi a capital imperial do Japão por mais de mil anos, antes de Tóquio?",Osaka,Nara,Quioto,Kamakura,C
+13,Matemática e lógica,"Num grupo de 5 pessoas, todas se cumprimentam com um aperto de mão, uma única vez. Quantos apertos de mão acontecem?",15,20,10,25,C
+13,Tecnologia,Qual empresa criou a linguagem de programação Java?,Microsoft,Sun Microsystems,IBM,Apple,B
+13,Culinária,A tequila é produzida a partir de qual planta?,Cacto saguaro,Agave-azul,Milho,Cana-de-açúcar,B
+13,Língua portuguesa,Em qual destas palavras há um hiato?,Pai,Saúde,Quase,Chapéu,B
+14,Esportes,"Dos cinco anéis olímpicos, três ficam na fileira de cima. Qual é a cor do anel do meio dessa fileira?",Azul,Preto,Amarelo,Vermelho,B
+14,Ciência,Qual é a temperatura do zero absoluto em graus Celsius?,"-273,15 °C",-100 °C,"-373,15 °C","-459,67 °C",A
+14,Geografia,Qual é a capital de Burkina Faso?,Bamako,Niamei,Uagadugu,Acra,C
+14,História,Em que ano caiu o Império Romano do Ocidente?,395,410,1453,476,D
+14,Entretenimento,Quem foi a primeira mulher a ganhar o Oscar de Melhor Direção?,Kathryn Bigelow,Sofia Coppola,Jane Campion,Greta Gerwig,A
+14,Cultura geral,Qual é a única letra do alfabeto que não aparece no nome de nenhum estado dos Estados Unidos?,Q,J,X,Z,A
+14,Língua portuguesa,De qual língua vem a palavra 'álgebra'?,Grego,Latim,Persa,Árabe,D
+14,Matemática e lógica,Quantos zeros tem um googol?,10,64,100,1.000,C
+14,Tecnologia,Qual era o nome da rede militar e acadêmica que deu origem à internet?,Ethernet,BITNET,ARPANET,Usenet,C
+14,Culinária,"Qual café, um dos mais caros do mundo, é feito com grãos que passam pelo sistema digestivo de um animal?",Kopi luwak,Blue Mountain,Bourbon,Geisha,A
+14,Ciência,Quantas cavidades tem o estômago de uma vaca?,1,2,4,3,C
+14,História,Quem foi o último czar da Rússia?,Alexandre III,"Pedro, o Grande","Ivan, o Terrível",Nicolau II,D
+14,Geografia,Qual é o lago navegável mais alto do mundo?,Baikal,Vitória,Tanganica,Titicaca,D
+14,Esportes,"Até 2022, quem era o maior artilheiro da história das Copas do Mundo?",Miroslav Klose,Ronaldo,Gerd Müller,Lionel Messi,A
+14,Entretenimento,Qual banda lançou o álbum 'The Dark Side of the Moon'?,Led Zeppelin,Pink Floyd,The Who,Genesis,B
+14,Cultura geral,Qual país tem o maior número de pirâmides do mundo?,Egito,México,Sudão,Peru,C
+14,Língua portuguesa,Quem escreveu 'Macunaíma'?,Oswald de Andrade,Monteiro Lobato,Jorge Amado,Mário de Andrade,D
+14,Matemática e lógica,"Ao lançar dois dados comuns, qual é a probabilidade de sair 6 nos dois?",1/6,1/12,1/36,1/18,C
+14,Tecnologia,"Qual foi o primeiro vírus de computador para PCs com MS-DOS, criado em 1986 no Paquistão?",Brain,ILOVEYOU,Melissa,Stuxnet,A
+14,Culinária,Qual molho mexicano tradicional leva chocolate e pimentas?,Mole,Guacamole,Pico de gallo,Salsa verde,A
+14,Ciência,Quem descobriu a penicilina?,Alexander Fleming,Louis Pasteur,Robert Koch,Edward Jenner,A
+14,História,"Em qual batalha Napoleão foi derrotado definitivamente, em 1815?",Austerlitz,Trafalgar,Leipzig,Waterloo,D
+14,Geografia,Qual país tem o maior número de ilhas do mundo?,Finlândia,Noruega,Suécia,Indonésia,C
+14,Esportes,"Em qual país foi disputada a primeira Copa do Mundo de futebol feminino, em 1991?",Estados Unidos,Suécia,China,Alemanha,C
+14,Entretenimento,Qual cineasta dirigiu 'Deus e o Diabo na Terra do Sol'?,Nelson Pereira dos Santos,Glauber Rocha,Cacá Diegues,Walter Salles,B
+14,Cultura geral,Qual é a língua oficial do Suriname?,Inglês,Holandês,Espanhol,Francês,B
+14,Matemática e lógica,Quanto somam os ângulos internos de um hexágono?,360°,540°,720°,1.080°,C
+14,Tecnologia,"Qual linguagem de programação foi criada por Brendan Eich em cerca de 10 dias, em 1995?",Java,PHP,Python,JavaScript,D
+14,Culinária,Qual é o nome do pão judaico trançado servido no Shabat?,Bagel,Pita,Chalá,Matzá,C
+14,Língua portuguesa,Qual destas palavras contém as cinco vogais?,Paralelepípedo,Abacaxi,Eucalipto,Ornitorrinco,C
+15,História,"Nas moedas de centavos do Real lançadas em 1998, cada valor traz um personagem da história. Quem está na moeda de 50 centavos?",Deodoro da Fonseca,Dom Pedro I,Tiradentes,Barão do Rio Branco,D
+15,Geografia,Qual é a capital da Mongólia?,Astana,Bishkek,Tashkent,Ulan Bator,D
+15,Ciência,Qual é o metal que melhor conduz eletricidade?,Cobre,Ouro,Prata,Alumínio,C
+15,Esportes,"Quem marcou o primeiro gol da história das Copas do Mundo, em 1930?",Guillermo Stábile,Lucien Laurent,Pedro Cea,Héctor Castro,B
+15,Entretenimento,Qual foi o primeiro filme brasileiro a ganhar a Palma de Ouro em Cannes?,Central do Brasil,O Pagador de Promessas,Cidade de Deus,Vidas Secas,B
+15,Cultura geral,Qual é a única bandeira nacional que não tem formato retangular nem quadrado?,Suíça,Butão,Vaticano,Nepal,D
+15,Língua portuguesa,Qual é a maior palavra registrada nos dicionários da língua portuguesa?,Anticonstitucionalissimamente,Pneumoultramicroscopicossilicovulcanoconiótico,Inconstitucionalissimamente,Otorrinolaringologista,B
+15,Matemática e lógica,"Qual é o menor número inteiro positivo divisível por 1, 2, 3, 4, 5 e 6?",30,120,60,720,C
+15,Tecnologia,"Qual foi o primeiro domínio '.com' registrado na história, em 1985?",ibm.com,apple.com,symbolics.com,microsoft.com,C
+15,Culinária,O queijo manchego é originário de qual país?,Portugal,México,Itália,Espanha,D
+15,História,"Quanto tempo durou, na realidade, a Guerra dos Cem Anos?",99 anos,100 anos,120 anos,116 anos,D
+15,Geografia,Qual é a sede de governo mais alta do mundo?,Quito,La Paz,Bogotá,Katmandu,B
+15,Esportes,"Em qual cidade foram realizados os primeiros Jogos Olímpicos de Inverno, em 1924?",St. Moritz,Chamonix,Oslo,Innsbruck,B
+15,Entretenimento,Qual é o nome de batismo de Lady Gaga?,Robyn Fenty,Katheryn Hudson,Alecia Moore,Stefani Germanotta,D
+15,Cultura geral,Quantas teclas tem um piano padrão?,76,88,84,96,B
+15,Ciência,Qual é o menor osso do corpo humano?,Martelo,Bigorna,Falange,Estribo,D
+15,Língua portuguesa,Qual escritor de língua portuguesa ganhou o Prêmio Nobel de Literatura?,Fernando Pessoa,Eça de Queirós,José Saramago,Jorge Amado,C
+15,Matemática e lógica,"Contando quadrados de todos os tamanhos, quantos quadrados existem num tabuleiro de xadrez?",64,100,204,128,C
+15,Tecnologia,Quem inventou o mouse de computador?,Douglas Engelbart,Steve Jobs,Alan Kay,Bill Gates,A
+15,Culinária,"Qual tipo de caviar, de um esturjão do mar Cáspio, é considerado o mais caro?",Ossetra,Sevruga,Beluga,Kaluga,C
+15,História,"Em que ano foi assinada a Magna Carta, na Inglaterra?",1066,1314,1215,1492,C
+15,Geografia,"Qual é o único país do mundo que fica nos quatro hemisférios (norte, sul, leste e oeste)?",Equador,Indonésia,Gabão,Kiribati,D
+15,Esportes,"Quem foi o primeiro brasileiro a ganhar uma medalha de ouro olímpica, em 1920?",Adhemar Ferreira da Silva,Joaquim Cruz,Guilherme Paraense,Aurélio Miranda,C
+15,Entretenimento,Qual era o nome de batismo do cantor Cazuza?,Renato Manfredini Júnior,Agenor de Miranda Araújo Neto,Carlos Eduardo Pereira,José Ricardo Moreira,B
+15,Cultura geral,"Em Londres, o nome 'Big Ben' se refere originalmente a quê?",À torre,Ao relógio,Ao sino,Ao palácio,C
+15,Matemática e lógica,Quanto é 1 + 2 + 3 + ... + 1.000?,500.000,500.500,501.000,1.000.000,B
+15,Tecnologia,"Qual era a capacidade aproximada do primeiro disco rígido da IBM, de 1956?",5 KB,50 MB,5 MB,1 GB,C
+15,Língua portuguesa,"Quantos cantos tem 'Os Lusíadas', de Camões?",8,10,9,12,B
+15,Culinária,"Qual é o fungo mais caro do mundo, que cresce embaixo da terra e é caçado com cães?",Trufa branca,Shiitake,Morchella,Matsutake,A
+15,Ciência,"Qual planeta gira 'deitado', com o eixo inclinado cerca de 98 graus?",Netuno,Saturno,Urano,Vênus,C

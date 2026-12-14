@@ -2,7 +2,7 @@
 
 Todas as perguntas do jogo ficam num único arquivo: **`perguntas/perguntas.csv`**. Para adicionar, corrigir ou apagar perguntas, basta editar esse arquivo. O site não tem tela de edição.
 
-O arquivo já traz algumas perguntas de exemplo. Elas podem ser mantidas, alteradas ou apagadas.
+O arquivo já vem com 450 perguntas (30 por nível), que podem ser mantidas, corrigidas, trocadas ou apagadas.
 
 ## Meta
 

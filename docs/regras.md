@@ -110,7 +110,7 @@ Numa pergunta respondida em grupo, a ajuda **Universitários não pode ser usada
 
 As alternativas só podem ser escolhidas depois que todas aparecerem na tela.
 
-Opcionalmente, o grupo pode configurar um **tempo limite** para cada resposta (por exemplo, 60 segundos). Se o tempo acabar sem resposta, conta como erro.
+**Não há limite de tempo** para responder: o jogador pode pensar quanto quiser.
 
 ---
 
@@ -132,7 +132,7 @@ O jogador consulta **os outros jogadores da partida**, e cada um diz qual altern
 - Ninguém é obrigado a responder.
 - A decisão final é sempre de quem pediu a ajuda.
 
-*Na versão digital:* como todos estão no mesmo lugar, os outros jogadores dizem a opinião em voz alta. A tela só mostra que a ajuda foi usada e dá um tempo para a conversa (sugestão: 30 segundos).
+*Na versão digital:* como todos estão no mesmo lugar, os outros jogadores dizem a opinião em voz alta. A tela só mostra que a ajuda foi usada. Não há limite de tempo para a conversa.
 
 ### 7.2 50/50
 
