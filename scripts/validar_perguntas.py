@@ -25,7 +25,7 @@ CATEGORIAS = {
     "Culinária",
     "Cultura geral",
 }
-META_POR_NIVEL = 30
+META_POR_NIVEL = 45
 
 
 def main() -> int:

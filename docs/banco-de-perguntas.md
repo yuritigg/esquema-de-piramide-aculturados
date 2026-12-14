@@ -2,11 +2,11 @@
 
 Todas as perguntas do jogo ficam num único arquivo: **`perguntas/perguntas.csv`**. Para adicionar, corrigir ou apagar perguntas, basta editar esse arquivo. O site não tem tela de edição.
 
-O arquivo já vem com 450 perguntas (30 por nível), que podem ser mantidas, corrigidas, trocadas ou apagadas.
+O arquivo já vem com 675 perguntas (45 por nível), que podem ser mantidas, corrigidas, trocadas ou apagadas.
 
 ## Meta
 
-**30 perguntas por nível, 450 no total.** Os níveis baixos são os mais usados, porque quem está perdendo fica muito tempo neles. Se der para escrever mais perguntas em algum nível, comece pelos níveis 1 a 5.
+**45 perguntas por nível, 675 no total.** Os níveis baixos são os mais usados, porque quem está perdendo fica muito tempo neles. Se der para escrever mais perguntas em algum nível, comece pelos níveis 1 a 5.
 
 ## Formato do arquivo
 
@@ -83,7 +83,7 @@ Depois de editar, rode:
 python3 scripts/validar_perguntas.py
 ```
 
-O script mostra quantas perguntas existem em cada nível (e quantas faltam para chegar a 30) e aponta erros como nível inválido, categoria escrita errado, campo vazio, alternativas repetidas, letra da resposta inválida e perguntas duplicadas.
+O script mostra quantas perguntas existem em cada nível (e quantas faltam para chegar a 45) e aponta erros como nível inválido, categoria escrita errado, campo vazio, alternativas repetidas, letra da resposta inválida e perguntas duplicadas.
 
 ## Atualizando o site
 

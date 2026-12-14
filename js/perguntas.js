@@ -5850,5 +5850,2930 @@ window.PERGUNTAS = [
 "Vênus"
 ],
 "correta": 2
+},
+{
+"id": "dadfa1f0e4",
+"nivel": 1,
+"categoria": "Geografia",
+"pergunta": "Qual é a capital de Portugal?",
+"alternativas": [
+"Porto",
+"Madri",
+"Coimbra",
+"Lisboa"
+],
+"correta": 3
+},
+{
+"id": "3b95601b82",
+"nivel": 1,
+"categoria": "Ciência",
+"pergunta": "Quantas patas tem um inseto?",
+"alternativas": [
+"4",
+"6",
+"8",
+"10"
+],
+"correta": 1
+},
+{
+"id": "2a04f73bde",
+"nivel": 1,
+"categoria": "Matemática e lógica",
+"pergunta": "Quanto é 9 + 6?",
+"alternativas": [
+"15",
+"13",
+"14",
+"16"
+],
+"correta": 0
+},
+{
+"id": "443d84cf05",
+"nivel": 1,
+"categoria": "Entretenimento",
+"pergunta": "Em 'Frozen', qual é o nome do boneco de neve?",
+"alternativas": [
+"Sven",
+"Kristoff",
+"Hans",
+"Olaf"
+],
+"correta": 3
+},
+{
+"id": "f2807e4dca",
+"nivel": 1,
+"categoria": "Esportes",
+"pergunta": "Em qual esporte se arremessa uma bola laranja numa cesta?",
+"alternativas": [
+"Vôlei",
+"Handebol",
+"Tênis",
+"Basquete"
+],
+"correta": 3
+},
+{
+"id": "544e58610d",
+"nivel": 1,
+"categoria": "Culinária",
+"pergunta": "O queijo é feito a partir de quê?",
+"alternativas": [
+"Farinha",
+"Ovo",
+"Leite",
+"Açúcar"
+],
+"correta": 2
+},
+{
+"id": "765373aa81",
+"nivel": 1,
+"categoria": "Língua portuguesa",
+"pergunta": "Qual é o feminino de 'rei'?",
+"alternativas": [
+"Reina",
+"Reia",
+"Rainha",
+"Princesa"
+],
+"correta": 2
+},
+{
+"id": "337882fcdc",
+"nivel": 1,
+"categoria": "História",
+"pergunta": "Qual animal os cavaleiros medievais montavam?",
+"alternativas": [
+"Camelo",
+"Cavalo",
+"Elefante",
+"Burro"
+],
+"correta": 1
+},
+{
+"id": "17991d3b33",
+"nivel": 1,
+"categoria": "Tecnologia",
+"pergunta": "Qual parte do celular é usada para tirar fotos?",
+"alternativas": [
+"Microfone",
+"Alto-falante",
+"Bateria",
+"Câmera"
+],
+"correta": 3
+},
+{
+"id": "d662625c2e",
+"nivel": 1,
+"categoria": "Cultura geral",
+"pergunta": "Quantos dias tem uma semana?",
+"alternativas": [
+"7",
+"5",
+"6",
+"8"
+],
+"correta": 0
+},
+{
+"id": "455b965082",
+"nivel": 1,
+"categoria": "Ciência",
+"pergunta": "Qual animal produz o mel?",
+"alternativas": [
+"Vespa",
+"Formiga",
+"Borboleta",
+"Abelha"
+],
+"correta": 3
+},
+{
+"id": "afaf9825cc",
+"nivel": 1,
+"categoria": "Geografia",
+"pergunta": "Em que país fica a Torre Eiffel?",
+"alternativas": [
+"Itália",
+"França",
+"Inglaterra",
+"Espanha"
+],
+"correta": 1
+},
+{
+"id": "d5b0b35bed",
+"nivel": 1,
+"categoria": "Entretenimento",
+"pergunta": "Qual é a cor do Hulk?",
+"alternativas": [
+"Azul",
+"Verde",
+"Vermelho",
+"Roxo"
+],
+"correta": 1
+},
+{
+"id": "498eb172b2",
+"nivel": 1,
+"categoria": "Esportes",
+"pergunta": "No futebol, qual jogador pode pegar a bola com as mãos dentro da área?",
+"alternativas": [
+"Zagueiro",
+"Atacante",
+"Lateral",
+"Goleiro"
+],
+"correta": 3
+},
+{
+"id": "b15d0ec921",
+"nivel": 1,
+"categoria": "Cultura geral",
+"pergunta": "Qual é o nome da festa brasileira com fogueira, quadrilha e pamonha?",
+"alternativas": [
+"Festa junina",
+"Carnaval",
+"Réveillon",
+"Oktoberfest"
+],
+"correta": 0
+},
+{
+"id": "78dc6d7570",
+"nivel": 2,
+"categoria": "Geografia",
+"pergunta": "Qual é a capital da Espanha?",
+"alternativas": [
+"Madri",
+"Barcelona",
+"Sevilha",
+"Lisboa"
+],
+"correta": 0
+},
+{
+"id": "e542793ec2",
+"nivel": 2,
+"categoria": "Ciência",
+"pergunta": "Qual órgão bombeia o sangue pelo corpo?",
+"alternativas": [
+"Pulmão",
+"Coração",
+"Fígado",
+"Rim"
+],
+"correta": 1
+},
+{
+"id": "a5d0b97cbe",
+"nivel": 2,
+"categoria": "Matemática e lógica",
+"pergunta": "Quanto é 6 × 7?",
+"alternativas": [
+"36",
+"42",
+"48",
+"49"
+],
+"correta": 1
+},
+{
+"id": "4918d5c875",
+"nivel": 2,
+"categoria": "Entretenimento",
+"pergunta": "Qual é o nome do peixinho-palhaço que se perde no filme da Pixar?",
+"alternativas": [
+"Dory",
+"Nemo",
+"Marlin",
+"Gill"
+],
+"correta": 1
+},
+{
+"id": "0871863523",
+"nivel": 2,
+"categoria": "Esportes",
+"pergunta": "Quantos jogadores cada time tem em quadra no futsal?",
+"alternativas": [
+"6",
+"7",
+"5",
+"11"
+],
+"correta": 2
+},
+{
+"id": "7adbc61d7b",
+"nivel": 2,
+"categoria": "Culinária",
+"pergunta": "Qual destes vegetais tem cor laranja?",
+"alternativas": [
+"Cenoura",
+"Beterraba",
+"Pepino",
+"Chuchu"
+],
+"correta": 0
+},
+{
+"id": "429a80cb32",
+"nivel": 2,
+"categoria": "Língua portuguesa",
+"pergunta": "Qual é o diminutivo de 'flor'?",
+"alternativas": [
+"Florão",
+"Florzinha",
+"Floreira",
+"Florada"
+],
+"correta": 1
+},
+{
+"id": "28b4aefb96",
+"nivel": 2,
+"categoria": "História",
+"pergunta": "Tiradentes ganhou esse apelido porque também trabalhava como:",
+"alternativas": [
+"Padeiro",
+"Dentista",
+"Ferreiro",
+"Alfaiate"
+],
+"correta": 1
+},
+{
+"id": "2bc736f3bd",
+"nivel": 2,
+"categoria": "Tecnologia",
+"pergunta": "Qual destes aplicativos é usado para trocar mensagens?",
+"alternativas": [
+"Spotify",
+"WhatsApp",
+"Netflix",
+"Waze"
+],
+"correta": 1
+},
+{
+"id": "8d95282b61",
+"nivel": 2,
+"categoria": "Cultura geral",
+"pergunta": "Qual estação do ano vem logo depois do inverno?",
+"alternativas": [
+"Verão",
+"Outono",
+"Estiagem",
+"Primavera"
+],
+"correta": 3
+},
+{
+"id": "6752771fde",
+"nivel": 2,
+"categoria": "Ciência",
+"pergunta": "Como se chama a passagem da água do estado líquido para o vapor?",
+"alternativas": [
+"Evaporação",
+"Condensação",
+"Solidificação",
+"Fusão"
+],
+"correta": 0
+},
+{
+"id": "4a33cf8e50",
+"nivel": 2,
+"categoria": "Geografia",
+"pergunta": "Qual é a capital do Rio Grande do Sul?",
+"alternativas": [
+"Caxias do Sul",
+"Pelotas",
+"Porto Alegre",
+"Florianópolis"
+],
+"correta": 2
+},
+{
+"id": "03fcfac493",
+"nivel": 2,
+"categoria": "Entretenimento",
+"pergunta": "Qual é o nome do cachorro do Charlie Brown?",
+"alternativas": [
+"Pluto",
+"Bidu",
+"Snoopy",
+"Scooby"
+],
+"correta": 2
+},
+{
+"id": "e671652055",
+"nivel": 2,
+"categoria": "Esportes",
+"pergunta": "Em qual esporte se usa um taco para acertar a bola em buracos num gramado?",
+"alternativas": [
+"Golfe",
+"Hóquei",
+"Críquete",
+"Polo"
+],
+"correta": 0
+},
+{
+"id": "2697030926",
+"nivel": 2,
+"categoria": "Culinária",
+"pergunta": "O croissant é um pão famoso de qual país?",
+"alternativas": [
+"Itália",
+"Alemanha",
+"França",
+"Espanha"
+],
+"correta": 2
+},
+{
+"id": "94f06a9320",
+"nivel": 3,
+"categoria": "Geografia",
+"pergunta": "Qual é o país mais populoso da América do Sul?",
+"alternativas": [
+"Argentina",
+"Brasil",
+"Colômbia",
+"Peru"
+],
+"correta": 1
+},
+{
+"id": "98d0294075",
+"nivel": 3,
+"categoria": "História",
+"pergunta": "Como se chamavam as comunidades formadas por escravizados que fugiam?",
+"alternativas": [
+"Aldeias",
+"Senzalas",
+"Quilombos",
+"Engenhos"
+],
+"correta": 2
+},
+{
+"id": "8186286de2",
+"nivel": 3,
+"categoria": "Ciência",
+"pergunta": "Qual gás precisamos respirar para viver?",
+"alternativas": [
+"Gás carbônico",
+"Nitrogênio",
+"Oxigênio",
+"Hélio"
+],
+"correta": 2
+},
+{
+"id": "a5eb2fc036",
+"nivel": 3,
+"categoria": "Matemática e lógica",
+"pergunta": "Quanto é 100 dividido por 4?",
+"alternativas": [
+"20",
+"40",
+"50",
+"25"
+],
+"correta": 3
+},
+{
+"id": "19e0c41eaa",
+"nivel": 3,
+"categoria": "Língua portuguesa",
+"pergunta": "Qual é o plural de 'animal'?",
+"alternativas": [
+"Animals",
+"Animaes",
+"Animales",
+"Animais"
+],
+"correta": 3
+},
+{
+"id": "cfad14d983",
+"nivel": 3,
+"categoria": "Entretenimento",
+"pergunta": "Qual é o nome da menina que cai na toca do coelho e vai parar no País das Maravilhas?",
+"alternativas": [
+"Dorothy",
+"Wendy",
+"Alice",
+"Bela"
+],
+"correta": 2
+},
+{
+"id": "abc71b3fa8",
+"nivel": 3,
+"categoria": "Esportes",
+"pergunta": "Qual seleção é conhecida pela camisa 'canarinho'?",
+"alternativas": [
+"Argentina",
+"Uruguai",
+"Brasil",
+"Alemanha"
+],
+"correta": 2
+},
+{
+"id": "23b2e49d19",
+"nivel": 3,
+"categoria": "Tecnologia",
+"pergunta": "Qual destes guarda arquivos e é ligado na entrada USB?",
+"alternativas": [
+"Mouse",
+"Pen drive",
+"Webcam",
+"Fone de ouvido"
+],
+"correta": 1
+},
+{
+"id": "6a6c01ad74",
+"nivel": 3,
+"categoria": "Culinária",
+"pergunta": "Qual destes doces é típico de festa junina?",
+"alternativas": [
+"Pudim",
+"Mousse",
+"Paçoca",
+"Brownie"
+],
+"correta": 2
+},
+{
+"id": "07ef7b1a5d",
+"nivel": 3,
+"categoria": "Cultura geral",
+"pergunta": "Qual ave branca é o símbolo mais conhecido da paz?",
+"alternativas": [
+"Águia",
+"Coruja",
+"Garça",
+"Pomba"
+],
+"correta": 3
+},
+{
+"id": "86405cb8fe",
+"nivel": 3,
+"categoria": "Geografia",
+"pergunta": "Em qual estado fica a cidade de Manaus?",
+"alternativas": [
+"Pará",
+"Roraima",
+"Amazonas",
+"Acre"
+],
+"correta": 2
+},
+{
+"id": "0ae5923930",
+"nivel": 3,
+"categoria": "Cultura geral",
+"pergunta": "Quem pintou a Mona Lisa?",
+"alternativas": [
+"Michelangelo",
+"Rafael",
+"Van Gogh",
+"Leonardo da Vinci"
+],
+"correta": 3
+},
+{
+"id": "c2aa60c258",
+"nivel": 3,
+"categoria": "Ciência",
+"pergunta": "Qual é o maior planeta do Sistema Solar?",
+"alternativas": [
+"Júpiter",
+"Saturno",
+"Netuno",
+"Terra"
+],
+"correta": 0
+},
+{
+"id": "3c901b466d",
+"nivel": 3,
+"categoria": "Entretenimento",
+"pergunta": "Qual dupla sertaneja tem Xororó como um dos integrantes?",
+"alternativas": [
+"Zezé Di Camargo & Luciano",
+"Bruno & Marrone",
+"Leandro & Leonardo",
+"Chitãozinho & Xororó"
+],
+"correta": 3
+},
+{
+"id": "2474c29518",
+"nivel": 3,
+"categoria": "Matemática e lógica",
+"pergunta": "Quantos lados tem um pentágono?",
+"alternativas": [
+"4",
+"6",
+"5",
+"8"
+],
+"correta": 2
+},
+{
+"id": "a44cd53a3a",
+"nivel": 4,
+"categoria": "Geografia",
+"pergunta": "Qual é a capital de Pernambuco?",
+"alternativas": [
+"Olinda",
+"Recife",
+"Fortaleza",
+"João Pessoa"
+],
+"correta": 1
+},
+{
+"id": "6e0e7e4016",
+"nivel": 4,
+"categoria": "História",
+"pergunta": "Qual navio afundou em 1912 depois de bater num iceberg?",
+"alternativas": [
+"Lusitania",
+"Titanic",
+"Britannic",
+"Queen Mary"
+],
+"correta": 1
+},
+{
+"id": "bd5a38061d",
+"nivel": 4,
+"categoria": "Ciência",
+"pergunta": "Quantos dentes tem um adulto com a dentição completa?",
+"alternativas": [
+"28",
+"30",
+"32",
+"36"
+],
+"correta": 2
+},
+{
+"id": "2bbeff8338",
+"nivel": 4,
+"categoria": "Matemática e lógica",
+"pergunta": "Quanto é 10% de 350?",
+"alternativas": [
+"3,5",
+"30",
+"45",
+"35"
+],
+"correta": 3
+},
+{
+"id": "187b8f37c7",
+"nivel": 4,
+"categoria": "Língua portuguesa",
+"pergunta": "Qual é o antônimo de 'antigo'?",
+"alternativas": [
+"Velho",
+"Arcaico",
+"Moderno",
+"Clássico"
+],
+"correta": 2
+},
+{
+"id": "496bbbbc8e",
+"nivel": 4,
+"categoria": "Entretenimento",
+"pergunta": "Quem criou a Turma da Mônica?",
+"alternativas": [
+"Mauricio de Sousa",
+"Ziraldo",
+"Monteiro Lobato",
+"Henfil"
+],
+"correta": 0
+},
+{
+"id": "5c94227940",
+"nivel": 4,
+"categoria": "Esportes",
+"pergunta": "Em qual cidade fica o estádio do Maracanã?",
+"alternativas": [
+"Rio de Janeiro",
+"São Paulo",
+"Belo Horizonte",
+"Salvador"
+],
+"correta": 0
+},
+{
+"id": "ae405af03b",
+"nivel": 4,
+"categoria": "Tecnologia",
+"pergunta": "Qual empresa fabrica os videogames Xbox?",
+"alternativas": [
+"Sony",
+"Nintendo",
+"Sega",
+"Microsoft"
+],
+"correta": 3
+},
+{
+"id": "4d20f254aa",
+"nivel": 4,
+"categoria": "Culinária",
+"pergunta": "O brigadeiro é um doce criado em qual país?",
+"alternativas": [
+"Portugal",
+"Argentina",
+"França",
+"Brasil"
+],
+"correta": 3
+},
+{
+"id": "07860ea451",
+"nivel": 4,
+"categoria": "Cultura geral",
+"pergunta": "Quantas cores aparecem na bandeira do Brasil?",
+"alternativas": [
+"3",
+"5",
+"6",
+"4"
+],
+"correta": 3
+},
+{
+"id": "a59c1430cf",
+"nivel": 4,
+"categoria": "Geografia",
+"pergunta": "Qual é a maior floresta tropical do mundo?",
+"alternativas": [
+"Floresta do Congo",
+"Mata Atlântica",
+"Floresta de Bornéu",
+"Amazônia"
+],
+"correta": 3
+},
+{
+"id": "6f6e8031f2",
+"nivel": 4,
+"categoria": "Ciência",
+"pergunta": "Qual destes animais é um mamífero que vive no mar?",
+"alternativas": [
+"Tubarão",
+"Baleia",
+"Polvo",
+"Atum"
+],
+"correta": 1
+},
+{
+"id": "9df135f0e8",
+"nivel": 4,
+"categoria": "Matemática e lógica",
+"pergunta": "Quantos minutos tem um dia?",
+"alternativas": [
+"1.000",
+"1.240",
+"2.400",
+"1.440"
+],
+"correta": 3
+},
+{
+"id": "b481e62ec6",
+"nivel": 4,
+"categoria": "Entretenimento",
+"pergunta": "Em qual saga de filmes aparece Darth Vader?",
+"alternativas": [
+"Star Trek",
+"Star Wars",
+"Duna",
+"Matrix"
+],
+"correta": 1
+},
+{
+"id": "5ce51186bc",
+"nivel": 4,
+"categoria": "História",
+"pergunta": "Qual foi o primeiro país a mandar um ser humano ao espaço?",
+"alternativas": [
+"União Soviética",
+"Estados Unidos",
+"China",
+"Alemanha"
+],
+"correta": 0
+},
+{
+"id": "92f8ae5784",
+"nivel": 5,
+"categoria": "Geografia",
+"pergunta": "Qual é a capital do Ceará?",
+"alternativas": [
+"Natal",
+"São Luís",
+"Teresina",
+"Fortaleza"
+],
+"correta": 3
+},
+{
+"id": "b5df4dcabf",
+"nivel": 5,
+"categoria": "História",
+"pergunta": "Qual presidente brasileiro ficou conhecido como 'pai dos pobres'?",
+"alternativas": [
+"Juscelino Kubitschek",
+"Eurico Gaspar Dutra",
+"Jânio Quadros",
+"Getúlio Vargas"
+],
+"correta": 3
+},
+{
+"id": "413a4a727d",
+"nivel": 5,
+"categoria": "Ciência",
+"pergunta": "Qual é o nome da força que nos mantém presos ao chão?",
+"alternativas": [
+"Magnetismo",
+"Atrito",
+"Inércia",
+"Gravidade"
+],
+"correta": 3
+},
+{
+"id": "09cf5fe4dd",
+"nivel": 5,
+"categoria": "Matemática e lógica",
+"pergunta": "Quanto é 15 × 4?",
+"alternativas": [
+"45",
+"60",
+"55",
+"65"
+],
+"correta": 1
+},
+{
+"id": "74bc9906a7",
+"nivel": 5,
+"categoria": "Língua portuguesa",
+"pergunta": "Qual é o coletivo de peixes?",
+"alternativas": [
+"Manada",
+"Cardume",
+"Rebanho",
+"Enxame"
+],
+"correta": 1
+},
+{
+"id": "43e50a8734",
+"nivel": 5,
+"categoria": "Entretenimento",
+"pergunta": "Em qual cidade fictícia vive o Batman?",
+"alternativas": [
+"Metrópolis",
+"Springfield",
+"Gotham",
+"Star City"
+],
+"correta": 2
+},
+{
+"id": "bbf2489b12",
+"nivel": 5,
+"categoria": "Esportes",
+"pergunta": "Em qual esporte existem as posições levantador, líbero e oposto?",
+"alternativas": [
+"Basquete",
+"Vôlei",
+"Handebol",
+"Futebol"
+],
+"correta": 1
+},
+{
+"id": "2ad7ec2f9a",
+"nivel": 5,
+"categoria": "Tecnologia",
+"pergunta": "O que significa 'baixar' um arquivo da internet?",
+"alternativas": [
+"Fazer upload",
+"Apagar",
+"Imprimir",
+"Fazer download"
+],
+"correta": 3
+},
+{
+"id": "afa6c54f05",
+"nivel": 5,
+"categoria": "Culinária",
+"pergunta": "O ketchup é feito principalmente com qual ingrediente?",
+"alternativas": [
+"Tomate",
+"Pimentão",
+"Beterraba",
+"Cenoura"
+],
+"correta": 0
+},
+{
+"id": "e306ce173b",
+"nivel": 5,
+"categoria": "Cultura geral",
+"pergunta": "No xadrez, qual peça só se move na diagonal?",
+"alternativas": [
+"Torre",
+"Cavalo",
+"Bispo",
+"Rei"
+],
+"correta": 2
+},
+{
+"id": "49f1e8c45b",
+"nivel": 5,
+"categoria": "Geografia",
+"pergunta": "Qual é o maior país do mundo em área?",
+"alternativas": [
+"Rússia",
+"Canadá",
+"China",
+"Estados Unidos"
+],
+"correta": 0
+},
+{
+"id": "54fac9ce11",
+"nivel": 5,
+"categoria": "História",
+"pergunta": "Em que ano o Brasil se tornou independente de Portugal?",
+"alternativas": [
+"1808",
+"1822",
+"1889",
+"1500"
+],
+"correta": 1
+},
+{
+"id": "2cac6fecf9",
+"nivel": 5,
+"categoria": "Ciência",
+"pergunta": "Qual animal é famoso por mudar de cor para se camuflar?",
+"alternativas": [
+"Camaleão",
+"Iguana",
+"Lagartixa",
+"Sapo"
+],
+"correta": 0
+},
+{
+"id": "f1baf13f0d",
+"nivel": 5,
+"categoria": "Esportes",
+"pergunta": "Em qual cidade foram realizados os Jogos Olímpicos de 2016?",
+"alternativas": [
+"São Paulo",
+"Tóquio",
+"Londres",
+"Rio de Janeiro"
+],
+"correta": 3
+},
+{
+"id": "ade47dcd21",
+"nivel": 5,
+"categoria": "Entretenimento",
+"pergunta": "Qual personagem verde do Dr. Seuss queria roubar o Natal?",
+"alternativas": [
+"Grinch",
+"Scrooge",
+"Krampus",
+"Jack Esqueleto"
+],
+"correta": 0
+},
+{
+"id": "0267b7b947",
+"nivel": 6,
+"categoria": "Geografia",
+"pergunta": "Qual é a capital da Alemanha?",
+"alternativas": [
+"Berlim",
+"Munique",
+"Frankfurt",
+"Hamburgo"
+],
+"correta": 0
+},
+{
+"id": "b0d2e00059",
+"nivel": 6,
+"categoria": "História",
+"pergunta": "Em que ano começou a Segunda Guerra Mundial?",
+"alternativas": [
+"1914",
+"1936",
+"1941",
+"1939"
+],
+"correta": 3
+},
+{
+"id": "79ca7516fc",
+"nivel": 6,
+"categoria": "Ciência",
+"pergunta": "Qual é o símbolo químico do oxigênio?",
+"alternativas": [
+"Ox",
+"O",
+"Og",
+"Om"
+],
+"correta": 1
+},
+{
+"id": "3d00ad0072",
+"nivel": 6,
+"categoria": "Matemática e lógica",
+"pergunta": "Qual é a raiz quadrada de 81?",
+"alternativas": [
+"7",
+"8",
+"9",
+"18"
+],
+"correta": 2
+},
+{
+"id": "dffb318015",
+"nivel": 6,
+"categoria": "Língua portuguesa",
+"pergunta": "Qual é o plural da palavra 'mal' (substantivo)?",
+"alternativas": [
+"Mals",
+"Maus",
+"Mais",
+"Males"
+],
+"correta": 3
+},
+{
+"id": "8f17059c0c",
+"nivel": 6,
+"categoria": "Entretenimento",
+"pergunta": "Quem interpretou o Coringa no filme 'Coringa', de 2019?",
+"alternativas": [
+"Heath Ledger",
+"Jared Leto",
+"Jack Nicholson",
+"Joaquin Phoenix"
+],
+"correta": 3
+},
+{
+"id": "4b8961e216",
+"nivel": 6,
+"categoria": "Esportes",
+"pergunta": "Quantos jogadores um time de handebol tem em quadra?",
+"alternativas": [
+"5",
+"7",
+"6",
+"11"
+],
+"correta": 1
+},
+{
+"id": "9fe077d7ce",
+"nivel": 6,
+"categoria": "Tecnologia",
+"pergunta": "Qual empresa criou o buscador Bing?",
+"alternativas": [
+"Google",
+"Yahoo",
+"Apple",
+"Microsoft"
+],
+"correta": 3
+},
+{
+"id": "927fe57669",
+"nivel": 6,
+"categoria": "Culinária",
+"pergunta": "A paella é um prato típico de qual país?",
+"alternativas": [
+"Itália",
+"Portugal",
+"Espanha",
+"México"
+],
+"correta": 2
+},
+{
+"id": "cee766e23d",
+"nivel": 6,
+"categoria": "Cultura geral",
+"pergunta": "Como se chama o relógio que mede o tempo com areia?",
+"alternativas": [
+"Clepsidra",
+"Ampulheta",
+"Relógio de sol",
+"Cronômetro"
+],
+"correta": 1
+},
+{
+"id": "74f86d8c7b",
+"nivel": 6,
+"categoria": "Geografia",
+"pergunta": "Qual oceano fica entre a África e a Austrália?",
+"alternativas": [
+"Atlântico",
+"Índico",
+"Pacífico",
+"Ártico"
+],
+"correta": 1
+},
+{
+"id": "4d0bfabd52",
+"nivel": 6,
+"categoria": "História",
+"pergunta": "Qual civilização inventou o papel?",
+"alternativas": [
+"Egípcios",
+"Romanos",
+"Gregos",
+"Chineses"
+],
+"correta": 3
+},
+{
+"id": "d99410d40b",
+"nivel": 6,
+"categoria": "Ciência",
+"pergunta": "Quantas cavidades (câmaras) tem o coração humano?",
+"alternativas": [
+"4",
+"2",
+"3",
+"5"
+],
+"correta": 0
+},
+{
+"id": "bdb7318a16",
+"nivel": 6,
+"categoria": "Entretenimento",
+"pergunta": "Quem gravou o sucesso 'Ai Se Eu Te Pego', de 2011?",
+"alternativas": [
+"Gusttavo Lima",
+"Luan Santana",
+"Lucas Lucco",
+"Michel Teló"
+],
+"correta": 3
+},
+{
+"id": "f728ec9f78",
+"nivel": 6,
+"categoria": "Matemática e lógica",
+"pergunta": "Quanto é 3 elevado ao cubo?",
+"alternativas": [
+"27",
+"9",
+"18",
+"81"
+],
+"correta": 0
+},
+{
+"id": "3a6b8e8c51",
+"nivel": 7,
+"categoria": "Geografia",
+"pergunta": "Qual é a capital do Chile?",
+"alternativas": [
+"Valparaíso",
+"Lima",
+"Montevidéu",
+"Santiago"
+],
+"correta": 3
+},
+{
+"id": "7a306dd7cd",
+"nivel": 7,
+"categoria": "História",
+"pergunta": "Quem foi o primeiro presidente dos Estados Unidos?",
+"alternativas": [
+"Abraham Lincoln",
+"George Washington",
+"Thomas Jefferson",
+"John Adams"
+],
+"correta": 1
+},
+{
+"id": "b49db73be3",
+"nivel": 7,
+"categoria": "Ciência",
+"pergunta": "Qual é o planeta mais distante do Sol?",
+"alternativas": [
+"Urano",
+"Saturno",
+"Júpiter",
+"Netuno"
+],
+"correta": 3
+},
+{
+"id": "407561182c",
+"nivel": 7,
+"categoria": "Matemática e lógica",
+"pergunta": "Quanto é 2³ + 2²?",
+"alternativas": [
+"10",
+"14",
+"12",
+"32"
+],
+"correta": 2
+},
+{
+"id": "896c232530",
+"nivel": 7,
+"categoria": "Língua portuguesa",
+"pergunta": "Qual figura de linguagem aparece em 'O vento sussurrava segredos'?",
+"alternativas": [
+"Hipérbole",
+"Metonímia",
+"Personificação",
+"Pleonasmo"
+],
+"correta": 2
+},
+{
+"id": "e5d1197e86",
+"nivel": 7,
+"categoria": "Entretenimento",
+"pergunta": "Quem é o diretor de Hogwarts nos primeiros livros de Harry Potter?",
+"alternativas": [
+"Alvo Dumbledore",
+"Severo Snape",
+"Minerva McGonagall",
+"Rúbeo Hagrid"
+],
+"correta": 0
+},
+{
+"id": "aa311d5d2f",
+"nivel": 7,
+"categoria": "Esportes",
+"pergunta": "Em quais países foi disputada a Copa do Mundo de 2002?",
+"alternativas": [
+"China e Japão",
+"Coreia do Sul e Japão",
+"Alemanha",
+"França"
+],
+"correta": 1
+},
+{
+"id": "901b37ea95",
+"nivel": 7,
+"categoria": "Tecnologia",
+"pergunta": "Qual é o nome da assistente de voz da Apple?",
+"alternativas": [
+"Siri",
+"Alexa",
+"Cortana",
+"Bixby"
+],
+"correta": 0
+},
+{
+"id": "f28e611cb3",
+"nivel": 7,
+"categoria": "Culinária",
+"pergunta": "Qual queijo é o tradicional da pizza margherita?",
+"alternativas": [
+"Muçarela",
+"Parmesão",
+"Provolone",
+"Gorgonzola"
+],
+"correta": 0
+},
+{
+"id": "705ed15131",
+"nivel": 7,
+"categoria": "Cultura geral",
+"pergunta": "Qual artista brasileira pintou o quadro 'Operários'?",
+"alternativas": [
+"Anita Malfatti",
+"Tarsila do Amaral",
+"Lygia Clark",
+"Djanira"
+],
+"correta": 1
+},
+{
+"id": "3fa2f7992a",
+"nivel": 7,
+"categoria": "Geografia",
+"pergunta": "Qual rio atravessa a cidade de Londres?",
+"alternativas": [
+"Tâmisa",
+"Sena",
+"Reno",
+"Danúbio"
+],
+"correta": 0
+},
+{
+"id": "e795901408",
+"nivel": 7,
+"categoria": "História",
+"pergunta": "Qual imperador francês morreu exilado na ilha de Santa Helena?",
+"alternativas": [
+"Luís XIV",
+"Carlos Magno",
+"Luís XVI",
+"Napoleão Bonaparte"
+],
+"correta": 3
+},
+{
+"id": "bd8f2d69e4",
+"nivel": 7,
+"categoria": "Ciência",
+"pergunta": "O que as abelhas coletam das flores para produzir o mel?",
+"alternativas": [
+"Seiva",
+"Néctar",
+"Orvalho",
+"Resina"
+],
+"correta": 1
+},
+{
+"id": "be0f802e26",
+"nivel": 7,
+"categoria": "Entretenimento",
+"pergunta": "Em qual série estão os personagens Eleven e Mike?",
+"alternativas": [
+"Dark",
+"Stranger Things",
+"The Walking Dead",
+"Riverdale"
+],
+"correta": 1
+},
+{
+"id": "14418a4ce3",
+"nivel": 7,
+"categoria": "Matemática e lógica",
+"pergunta": "Quantos lados tem um octógono?",
+"alternativas": [
+"6",
+"8",
+"10",
+"12"
+],
+"correta": 1
+},
+{
+"id": "91b9121d7a",
+"nivel": 8,
+"categoria": "Geografia",
+"pergunta": "Qual é a capital da Rússia?",
+"alternativas": [
+"São Petersburgo",
+"Kiev",
+"Moscou",
+"Minsk"
+],
+"correta": 2
+},
+{
+"id": "d83755aa39",
+"nivel": 8,
+"categoria": "História",
+"pergunta": "Qual navegador chegou à Índia pelo mar, contornando a África, em 1498?",
+"alternativas": [
+"Pedro Álvares Cabral",
+"Cristóvão Colombo",
+"Vasco da Gama",
+"Bartolomeu Dias"
+],
+"correta": 2
+},
+{
+"id": "bfbd58c6fb",
+"nivel": 8,
+"categoria": "Ciência",
+"pergunta": "Qual é a unidade de medida da força?",
+"alternativas": [
+"Joule",
+"Newton",
+"Pascal",
+"Watt"
+],
+"correta": 1
+},
+{
+"id": "4655c3c879",
+"nivel": 8,
+"categoria": "Matemática e lógica",
+"pergunta": "Quanto é 7 × 8 − 6?",
+"alternativas": [
+"42",
+"48",
+"50",
+"56"
+],
+"correta": 2
+},
+{
+"id": "6cef803fbc",
+"nivel": 8,
+"categoria": "Língua portuguesa",
+"pergunta": "Qual destas palavras é oxítona?",
+"alternativas": [
+"Café",
+"Mesa",
+"Lápis",
+"Árvore"
+],
+"correta": 0
+},
+{
+"id": "3f31c0fb38",
+"nivel": 8,
+"categoria": "Entretenimento",
+"pergunta": "Quem pintou 'A Noite Estrelada'?",
+"alternativas": [
+"Claude Monet",
+"Van Gogh",
+"Pablo Picasso",
+"Salvador Dalí"
+],
+"correta": 1
+},
+{
+"id": "989a6ce7f5",
+"nivel": 8,
+"categoria": "Esportes",
+"pergunta": "Uma partida de vôlei de quadra é disputada em melhor de quantos sets?",
+"alternativas": [
+"3",
+"4",
+"7",
+"5"
+],
+"correta": 3
+},
+{
+"id": "c07937767f",
+"nivel": 8,
+"categoria": "Tecnologia",
+"pergunta": "Em que ano a Apple foi fundada?",
+"alternativas": [
+"1970",
+"1980",
+"1984",
+"1976"
+],
+"correta": 3
+},
+{
+"id": "a0d912a921",
+"nivel": 8,
+"categoria": "Culinária",
+"pergunta": "O que é tahine?",
+"alternativas": [
+"Pasta de gergelim",
+"Pasta de grão-de-bico",
+"Molho de iogurte",
+"Queijo de cabra"
+],
+"correta": 0
+},
+{
+"id": "07b478a8d6",
+"nivel": 8,
+"categoria": "Cultura geral",
+"pergunta": "Qual cidade tem o apelido de 'Big Apple'?",
+"alternativas": [
+"Los Angeles",
+"Chicago",
+"Nova York",
+"Londres"
+],
+"correta": 2
+},
+{
+"id": "4239c394b4",
+"nivel": 8,
+"categoria": "Geografia",
+"pergunta": "Qual é o país mais populoso da América do Norte?",
+"alternativas": [
+"México",
+"Canadá",
+"Estados Unidos",
+"Cuba"
+],
+"correta": 2
+},
+{
+"id": "76b41a4a07",
+"nivel": 8,
+"categoria": "História",
+"pergunta": "Qual evento de 1922, em São Paulo, marcou o início do modernismo no Brasil?",
+"alternativas": [
+"Tropicália",
+"Semana de Arte Moderna",
+"Bossa Nova",
+"Cinema Novo"
+],
+"correta": 1
+},
+{
+"id": "6852d13ee2",
+"nivel": 8,
+"categoria": "Ciência",
+"pergunta": "Qual é o nome da galáxia onde fica o Sistema Solar?",
+"alternativas": [
+"Andrômeda",
+"Triângulo",
+"Via Láctea",
+"Sombreiro"
+],
+"correta": 2
+},
+{
+"id": "952e130e02",
+"nivel": 8,
+"categoria": "Entretenimento",
+"pergunta": "Qual cantora brasileira lançou o sucesso 'Envolver', de 2021?",
+"alternativas": [
+"Anitta",
+"Ludmilla",
+"Pabllo Vittar",
+"Iza"
+],
+"correta": 0
+},
+{
+"id": "6ed9eb58a9",
+"nivel": 8,
+"categoria": "Matemática e lógica",
+"pergunta": "Quantos graus tem um ângulo reto?",
+"alternativas": [
+"45",
+"90",
+"180",
+"360"
+],
+"correta": 1
+},
+{
+"id": "decb3cd5d7",
+"nivel": 9,
+"categoria": "Geografia",
+"pergunta": "Qual é a capital da Coreia do Sul?",
+"alternativas": [
+"Busan",
+"Seul",
+"Pyongyang",
+"Incheon"
+],
+"correta": 1
+},
+{
+"id": "4ba8fbc89c",
+"nivel": 9,
+"categoria": "História",
+"pergunta": "Em que ano foi promulgada a atual Constituição do Brasil?",
+"alternativas": [
+"1946",
+"1988",
+"1967",
+"1985"
+],
+"correta": 1
+},
+{
+"id": "1fe27a9570",
+"nivel": 9,
+"categoria": "Ciência",
+"pergunta": "Qual órgão filtra o sangue e produz a urina?",
+"alternativas": [
+"Rim",
+"Fígado",
+"Bexiga",
+"Baço"
+],
+"correta": 0
+},
+{
+"id": "cd30dec96f",
+"nivel": 9,
+"categoria": "Matemática e lógica",
+"pergunta": "Quantos segundos há em 1 hora e meia?",
+"alternativas": [
+"3.600",
+"5.400",
+"4.500",
+"9.000"
+],
+"correta": 1
+},
+{
+"id": "f70b85d8b6",
+"nivel": 9,
+"categoria": "Língua portuguesa",
+"pergunta": "Qual é o feminino de 'cônsul'?",
+"alternativas": [
+"Consulesa",
+"Cônsula",
+"Consuleza",
+"Consulina"
+],
+"correta": 0
+},
+{
+"id": "743a90e9a1",
+"nivel": 9,
+"categoria": "Entretenimento",
+"pergunta": "Quem escreveu 'O Pequeno Príncipe'?",
+"alternativas": [
+"Júlio Verne",
+"Victor Hugo",
+"Antoine de Saint-Exupéry",
+"Albert Camus"
+],
+"correta": 2
+},
+{
+"id": "c3dd73b165",
+"nivel": 9,
+"categoria": "Esportes",
+"pergunta": "Quantos jogadores um time de beisebol tem em campo na defesa?",
+"alternativas": [
+"9",
+"7",
+"10",
+"11"
+],
+"correta": 0
+},
+{
+"id": "3b3939e7f6",
+"nivel": 9,
+"categoria": "Tecnologia",
+"pergunta": "O que significa a sigla 'URL'?",
+"alternativas": [
+"Uniform Resource Locator",
+"Universal Remote Link",
+"Unique Resource List",
+"User Reference Line"
+],
+"correta": 0
+},
+{
+"id": "a7c94d4c98",
+"nivel": 9,
+"categoria": "Culinária",
+"pergunta": "Na culinária francesa, o que é 'mirepoix'?",
+"alternativas": [
+"Molho de manteiga",
+"Massa folhada",
+"Caldo de peixe",
+"Cebola, cenoura e salsão picados"
+],
+"correta": 3
+},
+{
+"id": "25859f1807",
+"nivel": 9,
+"categoria": "Cultura geral",
+"pergunta": "Quantas casas tem um tabuleiro de xadrez?",
+"alternativas": [
+"48",
+"64",
+"81",
+"100"
+],
+"correta": 1
+},
+{
+"id": "ae906504be",
+"nivel": 9,
+"categoria": "Geografia",
+"pergunta": "Qual país sul-americano tem o formato longo e estreito, entre os Andes e o Pacífico?",
+"alternativas": [
+"Peru",
+"Equador",
+"Chile",
+"Uruguai"
+],
+"correta": 2
+},
+{
+"id": "6feb94b513",
+"nivel": 9,
+"categoria": "História",
+"pergunta": "Qual navegador comandou a primeira viagem de volta ao mundo, iniciada em 1519?",
+"alternativas": [
+"Vasco da Gama",
+"Cristóvão Colombo",
+"Pedro Álvares Cabral",
+"Fernão de Magalhães"
+],
+"correta": 3
+},
+{
+"id": "1df76ce38e",
+"nivel": 9,
+"categoria": "Ciência",
+"pergunta": "Qual é o pigmento verde das plantas?",
+"alternativas": [
+"Caroteno",
+"Clorofila",
+"Melanina",
+"Hemoglobina"
+],
+"correta": 1
+},
+{
+"id": "8bbcd72020",
+"nivel": 9,
+"categoria": "Entretenimento",
+"pergunta": "Quem lançou o álbum 'Thriller', em 1982?",
+"alternativas": [
+"Prince",
+"Michael Jackson",
+"Stevie Wonder",
+"Lionel Richie"
+],
+"correta": 1
+},
+{
+"id": "976538da7e",
+"nivel": 9,
+"categoria": "Esportes",
+"pergunta": "Qual país sediou a Copa do Mundo de 1998?",
+"alternativas": [
+"Itália",
+"França",
+"Estados Unidos",
+"Alemanha"
+],
+"correta": 1
+},
+{
+"id": "e505d1c458",
+"nivel": 10,
+"categoria": "Geografia",
+"pergunta": "Qual é a capital da Islândia?",
+"alternativas": [
+"Oslo",
+"Helsinque",
+"Copenhague",
+"Reykjavik"
+],
+"correta": 3
+},
+{
+"id": "7f76245d05",
+"nivel": 10,
+"categoria": "História",
+"pergunta": "Em que ano foi assinada a Lei do Ventre Livre?",
+"alternativas": [
+"1850",
+"1885",
+"1888",
+"1871"
+],
+"correta": 3
+},
+{
+"id": "5f786a7c97",
+"nivel": 10,
+"categoria": "Ciência",
+"pergunta": "Qual elemento químico tem o símbolo 'Na'?",
+"alternativas": [
+"Nitrogênio",
+"Sódio",
+"Níquel",
+"Neônio"
+],
+"correta": 1
+},
+{
+"id": "ca8377de77",
+"nivel": 10,
+"categoria": "Matemática e lógica",
+"pergunta": "Qual é o mínimo múltiplo comum (MMC) de 4 e 6?",
+"alternativas": [
+"2",
+"6",
+"24",
+"12"
+],
+"correta": 3
+},
+{
+"id": "bbd5ac0d33",
+"nivel": 10,
+"categoria": "Língua portuguesa",
+"pergunta": "Qual é a grafia correta do verbo que significa \"deixar imóvel\"?",
+"alternativas": [
+"Paralisar",
+"Paralizar",
+"Paraliçar",
+"Paralyzar"
+],
+"correta": 0
+},
+{
+"id": "731e36e3fd",
+"nivel": 10,
+"categoria": "Entretenimento",
+"pergunta": "Qual pintor espanhol é famoso pelos relógios derretidos?",
+"alternativas": [
+"Salvador Dalí",
+"Pablo Picasso",
+"Joan Miró",
+"Francisco de Goya"
+],
+"correta": 0
+},
+{
+"id": "29e7836960",
+"nivel": 10,
+"categoria": "Esportes",
+"pergunta": "Em qual país foram criadas as regras do futebol moderno?",
+"alternativas": [
+"Brasil",
+"Inglaterra",
+"Itália",
+"França"
+],
+"correta": 1
+},
+{
+"id": "a965eaecff",
+"nivel": 10,
+"categoria": "Tecnologia",
+"pergunta": "Qual destas é uma linguagem usada para consultar bancos de dados?",
+"alternativas": [
+"HTML",
+"CSS",
+"SQL",
+"JSON"
+],
+"correta": 2
+},
+{
+"id": "d9284432ca",
+"nivel": 10,
+"categoria": "Culinária",
+"pergunta": "O fondue é um prato típico de qual país?",
+"alternativas": [
+"França",
+"Itália",
+"Bélgica",
+"Suíça"
+],
+"correta": 3
+},
+{
+"id": "44d481bc09",
+"nivel": 10,
+"categoria": "Cultura geral",
+"pergunta": "Quantas notas musicais tem a escala tradicional, de dó a si?",
+"alternativas": [
+"7",
+"5",
+"8",
+"12"
+],
+"correta": 0
+},
+{
+"id": "9e3c968ee3",
+"nivel": 10,
+"categoria": "Geografia",
+"pergunta": "Qual país, com mais de 17 mil ilhas, é o maior arquipélago do mundo?",
+"alternativas": [
+"Filipinas",
+"Japão",
+"Indonésia",
+"Maldivas"
+],
+"correta": 2
+},
+{
+"id": "37d19b7796",
+"nivel": 10,
+"categoria": "História",
+"pergunta": "Qual cidade romana foi soterrada pela erupção do Vesúvio em 79 d.C.?",
+"alternativas": [
+"Roma",
+"Atenas",
+"Cartago",
+"Pompeia"
+],
+"correta": 3
+},
+{
+"id": "38cf3180be",
+"nivel": 10,
+"categoria": "Ciência",
+"pergunta": "Qual é a fórmula química do gás carbônico?",
+"alternativas": [
+"CO",
+"O₂",
+"C₂O",
+"CO₂"
+],
+"correta": 3
+},
+{
+"id": "fa18c834a4",
+"nivel": 10,
+"categoria": "Entretenimento",
+"pergunta": "Quem escreveu 'Grande Sertão: Veredas'?",
+"alternativas": [
+"Graciliano Ramos",
+"Guimarães Rosa",
+"Jorge Amado",
+"Clarice Lispector"
+],
+"correta": 1
+},
+{
+"id": "d80a6edfc2",
+"nivel": 10,
+"categoria": "Matemática e lógica",
+"pergunta": "Se 5 máquinas fazem 5 peças em 5 minutos, quanto tempo 100 máquinas levam para fazer 100 peças?",
+"alternativas": [
+"1 minuto",
+"20 minutos",
+"5 minutos",
+"100 minutos"
+],
+"correta": 2
+},
+{
+"id": "4f54bb54f1",
+"nivel": 11,
+"categoria": "Geografia",
+"pergunta": "Qual é a capital da Finlândia?",
+"alternativas": [
+"Oslo",
+"Helsinque",
+"Estocolmo",
+"Tallinn"
+],
+"correta": 1
+},
+{
+"id": "f52f1778d7",
+"nivel": 11,
+"categoria": "História",
+"pergunta": "Quem passou a governar Cuba após a revolução de 1959?",
+"alternativas": [
+"Fidel Castro",
+"Fulgencio Batista",
+"Raúl Castro",
+"Che Guevara"
+],
+"correta": 0
+},
+{
+"id": "586346bf72",
+"nivel": 11,
+"categoria": "Ciência",
+"pergunta": "Qual é a unidade de medida da resistência elétrica?",
+"alternativas": [
+"Volt",
+"Ampère",
+"Watt",
+"Ohm"
+],
+"correta": 3
+},
+{
+"id": "3bbe7908a9",
+"nivel": 11,
+"categoria": "Matemática e lógica",
+"pergunta": "Quanto é 2 elevado a 10?",
+"alternativas": [
+"1.024",
+"512",
+"1.000",
+"2.048"
+],
+"correta": 0
+},
+{
+"id": "3487f5f6f4",
+"nivel": 11,
+"categoria": "Língua portuguesa",
+"pergunta": "Como se chama o acento usado para indicar a crase?",
+"alternativas": [
+"Acento agudo",
+"Til",
+"Acento grave",
+"Acento circunflexo"
+],
+"correta": 2
+},
+{
+"id": "e91c9f07eb",
+"nivel": 11,
+"categoria": "Entretenimento",
+"pergunta": "Qual banda brasileira lançou o álbum 'Cabeça Dinossauro', em 1986?",
+"alternativas": [
+"Legião Urbana",
+"Paralamas do Sucesso",
+"Ira!",
+"Titãs"
+],
+"correta": 3
+},
+{
+"id": "870272467e",
+"nivel": 11,
+"categoria": "Esportes",
+"pergunta": "Quantos quilômetros tem uma maratona oficial?",
+"alternativas": [
+"40 km",
+"42 km",
+"45 km",
+"42,195 km"
+],
+"correta": 3
+},
+{
+"id": "5f2974aecc",
+"nivel": 11,
+"categoria": "Tecnologia",
+"pergunta": "Em que ano o YouTube foi lançado?",
+"alternativas": [
+"2003",
+"2005",
+"2007",
+"2008"
+],
+"correta": 1
+},
+{
+"id": "fc98271e78",
+"nivel": 11,
+"categoria": "Culinária",
+"pergunta": "O tiramisù é uma sobremesa de qual país?",
+"alternativas": [
+"França",
+"Itália",
+"Suíça",
+"Áustria"
+],
+"correta": 1
+},
+{
+"id": "158921c09f",
+"nivel": 11,
+"categoria": "Cultura geral",
+"pergunta": "Qual instrumento de teclas e fole é a alma do forró?",
+"alternativas": [
+"Gaita de foles",
+"Sanfona",
+"Órgão",
+"Harpa"
+],
+"correta": 1
+},
+{
+"id": "6fc0373d6d",
+"nivel": 11,
+"categoria": "Geografia",
+"pergunta": "Qual é o ponto mais alto da América do Sul?",
+"alternativas": [
+"Chimborazo",
+"Huascarán",
+"Aconcágua",
+"Pico da Neblina"
+],
+"correta": 2
+},
+{
+"id": "9ddffb866b",
+"nivel": 11,
+"categoria": "História",
+"pergunta": "Em que ano o Muro de Berlim foi construído?",
+"alternativas": [
+"1949",
+"1955",
+"1971",
+"1961"
+],
+"correta": 3
+},
+{
+"id": "f85dda0572",
+"nivel": 11,
+"categoria": "Ciência",
+"pergunta": "Quantos pares de costelas tem o ser humano, normalmente?",
+"alternativas": [
+"10",
+"12",
+"14",
+"16"
+],
+"correta": 1
+},
+{
+"id": "3195321329",
+"nivel": 11,
+"categoria": "Entretenimento",
+"pergunta": "Quem dirigiu o filme 'Pulp Fiction'?",
+"alternativas": [
+"Martin Scorsese",
+"Quentin Tarantino",
+"Francis Ford Coppola",
+"Steven Spielberg"
+],
+"correta": 1
+},
+{
+"id": "a609da8dfb",
+"nivel": 11,
+"categoria": "Esportes",
+"pergunta": "Em que ano o Brasil conquistou sua quinta Copa do Mundo?",
+"alternativas": [
+"1994",
+"1998",
+"2002",
+"2006"
+],
+"correta": 2
+},
+{
+"id": "9d7ae8d0c7",
+"nivel": 12,
+"categoria": "Geografia",
+"pergunta": "Qual é a capital do Vietnã?",
+"alternativas": [
+"Ho Chi Minh",
+"Bangkok",
+"Phnom Penh",
+"Hanói"
+],
+"correta": 3
+},
+{
+"id": "fca041da11",
+"nivel": 12,
+"categoria": "História",
+"pergunta": "Qual foi o último país das Américas a abolir a escravidão?",
+"alternativas": [
+"Brasil",
+"Cuba",
+"Estados Unidos",
+"Porto Rico"
+],
+"correta": 0
+},
+{
+"id": "c02eb1e0db",
+"nivel": 12,
+"categoria": "Ciência",
+"pergunta": "Qual glândula produz a melatonina, o hormônio do sono?",
+"alternativas": [
+"Tireoide",
+"Hipófise",
+"Pineal",
+"Suprarrenal"
+],
+"correta": 2
+},
+{
+"id": "f5040fc01f",
+"nivel": 12,
+"categoria": "Matemática e lógica",
+"pergunta": "Quantos lados tem um icoságono?",
+"alternativas": [
+"12",
+"20",
+"15",
+"30"
+],
+"correta": 1
+},
+{
+"id": "06b8eceddb",
+"nivel": 12,
+"categoria": "Língua portuguesa",
+"pergunta": "Qual é o coletivo de camelos?",
+"alternativas": [
+"Manada",
+"Cáfila",
+"Récua",
+"Alcateia"
+],
+"correta": 1
+},
+{
+"id": "a0345da773",
+"nivel": 12,
+"categoria": "Entretenimento",
+"pergunta": "Quem compôs a ópera 'A Flauta Mágica'?",
+"alternativas": [
+"Verdi",
+"Wagner",
+"Mozart",
+"Puccini"
+],
+"correta": 2
+},
+{
+"id": "ba654c568c",
+"nivel": 12,
+"categoria": "Esportes",
+"pergunta": "Qual tenista brasileira foi número 1 do mundo e venceu Wimbledon três vezes?",
+"alternativas": [
+"Beatriz Haddad Maia",
+"Teliana Pereira",
+"Maria Esther Bueno",
+"Niege Dias"
+],
+"correta": 2
+},
+{
+"id": "0557e0b6ce",
+"nivel": 12,
+"categoria": "Tecnologia",
+"pergunta": "Qual foi o primeiro navegador gráfico a popularizar a web, em 1993?",
+"alternativas": [
+"Mosaic",
+"Netscape",
+"Internet Explorer",
+"Opera"
+],
+"correta": 0
+},
+{
+"id": "28a410c70e",
+"nivel": 12,
+"categoria": "Culinária",
+"pergunta": "O queijo emmental, famoso pelos buracos, é originário de qual país?",
+"alternativas": [
+"Holanda",
+"Suíça",
+"França",
+"Alemanha"
+],
+"correta": 1
+},
+{
+"id": "76584bd20f",
+"nivel": 12,
+"categoria": "Cultura geral",
+"pergunta": "Qual é a língua oficial de Angola?",
+"alternativas": [
+"Inglês",
+"Francês",
+"Suaíli",
+"Português"
+],
+"correta": 3
+},
+{
+"id": "b75086cba4",
+"nivel": 12,
+"categoria": "Geografia",
+"pergunta": "Qual estreito separa a Europa da África?",
+"alternativas": [
+"Gibraltar",
+"Bósforo",
+"Magalhães",
+"Ormuz"
+],
+"correta": 0
+},
+{
+"id": "24d6931f69",
+"nivel": 12,
+"categoria": "História",
+"pergunta": "Qual presidente brasileiro sofreu impeachment em 1992?",
+"alternativas": [
+"José Sarney",
+"Itamar Franco",
+"Fernando Henrique Cardoso",
+"Fernando Collor"
+],
+"correta": 3
+},
+{
+"id": "58068bcfac",
+"nivel": 12,
+"categoria": "Ciência",
+"pergunta": "Qual é a velocidade aproximada do som no ar?",
+"alternativas": [
+"34 m/s",
+"3.400 m/s",
+"300.000 km/s",
+"340 m/s"
+],
+"correta": 3
+},
+{
+"id": "9aeefd0d36",
+"nivel": 12,
+"categoria": "Entretenimento",
+"pergunta": "Qual animação japonesa ganhou o Oscar de Melhor Animação em 2003?",
+"alternativas": [
+"Meu Amigo Totoro",
+"A Viagem de Chihiro",
+"Princesa Mononoke",
+"Akira"
+],
+"correta": 1
+},
+{
+"id": "049aeecdad",
+"nivel": 12,
+"categoria": "Matemática e lógica",
+"pergunta": "Quantas diagonais tem um hexágono?",
+"alternativas": [
+"6",
+"12",
+"9",
+"15"
+],
+"correta": 2
+},
+{
+"id": "7cfd785c89",
+"nivel": 13,
+"categoria": "Geografia",
+"pergunta": "Qual é a capital da Etiópia?",
+"alternativas": [
+"Adis Abeba",
+"Nairóbi",
+"Cartum",
+"Asmara"
+],
+"correta": 0
+},
+{
+"id": "5e37c6713c",
+"nivel": 13,
+"categoria": "História",
+"pergunta": "Qual era a capital do Império Asteca?",
+"alternativas": [
+"Tenochtitlán",
+"Cusco",
+"Teotihuacán",
+"Chichén Itzá"
+],
+"correta": 0
+},
+{
+"id": "44dbc6243e",
+"nivel": 13,
+"categoria": "Ciência",
+"pergunta": "Qual elemento químico tem número atômico 6?",
+"alternativas": [
+"Oxigênio",
+"Carbono",
+"Nitrogênio",
+"Boro"
+],
+"correta": 1
+},
+{
+"id": "dec53c06d8",
+"nivel": 13,
+"categoria": "Matemática e lógica",
+"pergunta": "Quanto somam os ângulos internos de um pentágono?",
+"alternativas": [
+"540°",
+"360°",
+"450°",
+"720°"
+],
+"correta": 0
+},
+{
+"id": "ed691aaef7",
+"nivel": 13,
+"categoria": "Língua portuguesa",
+"pergunta": "Qual é o plural de 'júnior'?",
+"alternativas": [
+"Júniors",
+"Juniores",
+"Júniores",
+"Junioris"
+],
+"correta": 1
+},
+{
+"id": "3fb8a71362",
+"nivel": 13,
+"categoria": "Entretenimento",
+"pergunta": "Quem compôs 'As Quatro Estações'?",
+"alternativas": [
+"Bach",
+"Vivaldi",
+"Handel",
+"Haydn"
+],
+"correta": 1
+},
+{
+"id": "161e0f7a6c",
+"nivel": 13,
+"categoria": "Esportes",
+"pergunta": "Em qual cidade nasceu Pelé?",
+"alternativas": [
+"Santos",
+"Três Corações",
+"Bauru",
+"São Paulo"
+],
+"correta": 1
+},
+{
+"id": "60ec214206",
+"nivel": 13,
+"categoria": "Tecnologia",
+"pergunta": "Qual empresa lançou o primeiro microprocessador comercial, o 4004, em 1971?",
+"alternativas": [
+"Intel",
+"IBM",
+"AMD",
+"Motorola"
+],
+"correta": 0
+},
+{
+"id": "624c206892",
+"nivel": 13,
+"categoria": "Culinária",
+"pergunta": "O shoyu é feito principalmente a partir de quê?",
+"alternativas": [
+"Peixe fermentado",
+"Arroz",
+"Soja fermentada",
+"Gergelim"
+],
+"correta": 2
+},
+{
+"id": "a8195fa8ed",
+"nivel": 13,
+"categoria": "Cultura geral",
+"pergunta": "Qual pintor holandês pintou 'Moça com Brinco de Pérola'?",
+"alternativas": [
+"Rembrandt",
+"Van Gogh",
+"Rubens",
+"Vermeer"
+],
+"correta": 3
+},
+{
+"id": "6256a34b54",
+"nivel": 13,
+"categoria": "Geografia",
+"pergunta": "Qual é o maior país da África em área?",
+"alternativas": [
+"Argélia",
+"Sudão",
+"República Democrática do Congo",
+"Líbia"
+],
+"correta": 0
+},
+{
+"id": "9b9c225f74",
+"nivel": 13,
+"categoria": "História",
+"pergunta": "Quem foi o primeiro presidente eleito pelo voto direto depois da ditadura militar?",
+"alternativas": [
+"Tancredo Neves",
+"José Sarney",
+"Itamar Franco",
+"Fernando Collor"
+],
+"correta": 3
+},
+{
+"id": "fe40c4b776",
+"nivel": 13,
+"categoria": "Ciência",
+"pergunta": "Qual camada do Sol aparece como um halo durante um eclipse total?",
+"alternativas": [
+"Fotosfera",
+"Cromosfera",
+"Núcleo",
+"Coroa"
+],
+"correta": 3
+},
+{
+"id": "9adbd06b4d",
+"nivel": 13,
+"categoria": "Entretenimento",
+"pergunta": "Qual escritor criou o detetive Sherlock Holmes?",
+"alternativas": [
+"Agatha Christie",
+"Arthur Conan Doyle",
+"Edgar Allan Poe",
+"Charles Dickens"
+],
+"correta": 1
+},
+{
+"id": "af122010c8",
+"nivel": 13,
+"categoria": "Esportes",
+"pergunta": "Qual seleção venceu a primeira Copa América, em 1916?",
+"alternativas": [
+"Argentina",
+"Brasil",
+"Uruguai",
+"Chile"
+],
+"correta": 2
+},
+{
+"id": "55a368a3f1",
+"nivel": 14,
+"categoria": "Geografia",
+"pergunta": "Qual é a capital do Paquistão?",
+"alternativas": [
+"Islamabad",
+"Karachi",
+"Lahore",
+"Cabul"
+],
+"correta": 0
+},
+{
+"id": "767c101ab4",
+"nivel": 14,
+"categoria": "História",
+"pergunta": "Em que ano Constantinopla foi tomada pelos otomanos?",
+"alternativas": [
+"1204",
+"1492",
+"1517",
+"1453"
+],
+"correta": 3
+},
+{
+"id": "aace14c35c",
+"nivel": 14,
+"categoria": "Ciência",
+"pergunta": "Qual é o elemento químico mais abundante na crosta terrestre?",
+"alternativas": [
+"Silício",
+"Ferro",
+"Alumínio",
+"Oxigênio"
+],
+"correta": 3
+},
+{
+"id": "3a53426b05",
+"nivel": 14,
+"categoria": "Matemática e lógica",
+"pergunta": "Quantos números inteiros de dois algarismos existem?",
+"alternativas": [
+"90",
+"89",
+"99",
+"100"
+],
+"correta": 0
+},
+{
+"id": "232cc1b01a",
+"nivel": 14,
+"categoria": "Língua portuguesa",
+"pergunta": "Quem escreveu 'Memórias Póstumas de Brás Cubas'?",
+"alternativas": [
+"Machado de Assis",
+"José de Alencar",
+"Aluísio Azevedo",
+"Lima Barreto"
+],
+"correta": 0
+},
+{
+"id": "4279827be2",
+"nivel": 14,
+"categoria": "Entretenimento",
+"pergunta": "Qual foi o primeiro longa-metragem feito inteiramente em computação gráfica?",
+"alternativas": [
+"Shrek",
+"Toy Story",
+"Vida de Inseto",
+"FormiguinhaZ"
+],
+"correta": 1
+},
+{
+"id": "1a9edecdfc",
+"nivel": 14,
+"categoria": "Esportes",
+"pergunta": "Qual nadador brasileiro ganhou o ouro olímpico nos 50 m livre em 2008?",
+"alternativas": [
+"Gustavo Borges",
+"Thiago Pereira",
+"Bruno Fratus",
+"César Cielo"
+],
+"correta": 3
+},
+{
+"id": "3c8ffa2b34",
+"nivel": 14,
+"categoria": "Tecnologia",
+"pergunta": "Quem fundou a empresa de foguetes SpaceX?",
+"alternativas": [
+"Jeff Bezos",
+"Elon Musk",
+"Richard Branson",
+"Larry Page"
+],
+"correta": 1
+},
+{
+"id": "a487ab372e",
+"nivel": 14,
+"categoria": "Culinária",
+"pergunta": "Qual especiaria vem da casca de uma árvore?",
+"alternativas": [
+"Cravo",
+"Noz-moscada",
+"Canela",
+"Pimenta-do-reino"
+],
+"correta": 2
+},
+{
+"id": "97a29969fe",
+"nivel": 14,
+"categoria": "Cultura geral",
+"pergunta": "Quantas letras tem o alfabeto grego?",
+"alternativas": [
+"22",
+"26",
+"24",
+"28"
+],
+"correta": 2
+},
+{
+"id": "0368768e50",
+"nivel": 14,
+"categoria": "Geografia",
+"pergunta": "Qual é o rio mais longo da Ásia?",
+"alternativas": [
+"Ganges",
+"Mekong",
+"Yangtzé",
+"Indo"
+],
+"correta": 2
+},
+{
+"id": "41a049839a",
+"nivel": 14,
+"categoria": "História",
+"pergunta": "Qual monarca reinou por mais tempo no Reino Unido?",
+"alternativas": [
+"Rainha Vitória",
+"Elizabeth II",
+"Elizabeth I",
+"Jorge III"
+],
+"correta": 1
+},
+{
+"id": "b079abcdd2",
+"nivel": 14,
+"categoria": "Ciência",
+"pergunta": "Qual é a unidade de medida da frequência?",
+"alternativas": [
+"Decibel",
+"Joule",
+"Tesla",
+"Hertz"
+],
+"correta": 3
+},
+{
+"id": "7924a208f4",
+"nivel": 14,
+"categoria": "Entretenimento",
+"pergunta": "Qual foi a primeira novela diária da TV brasileira, de 1963?",
+"alternativas": [
+"Beto Rockfeller",
+"O Direito de Nascer",
+"Irmãos Coragem",
+"2-5499 Ocupado"
+],
+"correta": 3
+},
+{
+"id": "17a3bd0e42",
+"nivel": 14,
+"categoria": "Matemática e lógica",
+"pergunta": "Qual é o próximo número da sequência 1, 4, 9, 16, 25...?",
+"alternativas": [
+"30",
+"35",
+"36",
+"49"
+],
+"correta": 2
+},
+{
+"id": "bb99e3bfc1",
+"nivel": 15,
+"categoria": "Geografia",
+"pergunta": "Qual é o país menos populoso do mundo?",
+"alternativas": [
+"Vaticano",
+"Mônaco",
+"Nauru",
+"Tuvalu"
+],
+"correta": 0
+},
+{
+"id": "c54fb833fe",
+"nivel": 15,
+"categoria": "História",
+"pergunta": "Em que ano foi fundada a cidade de São Paulo?",
+"alternativas": [
+"1500",
+"1554",
+"1565",
+"1600"
+],
+"correta": 1
+},
+{
+"id": "b55527e09d",
+"nivel": 15,
+"categoria": "Ciência",
+"pergunta": "Além da equidna, qual é o único mamífero que põe ovos?",
+"alternativas": [
+"Tatu",
+"Pangolim",
+"Ornitorrinco",
+"Gambá"
+],
+"correta": 2
+},
+{
+"id": "9c1a21a752",
+"nivel": 15,
+"categoria": "Matemática e lógica",
+"pergunta": "Quantos zeros tem um trilhão?",
+"alternativas": [
+"9",
+"15",
+"18",
+"12"
+],
+"correta": 3
+},
+{
+"id": "d6b628f6b2",
+"nivel": 15,
+"categoria": "Língua portuguesa",
+"pergunta": "De qual língua vem a palavra 'saudade'?",
+"alternativas": [
+"Latim",
+"Árabe",
+"Tupi",
+"Grego"
+],
+"correta": 0
+},
+{
+"id": "8c726641af",
+"nivel": 15,
+"categoria": "Entretenimento",
+"pergunta": "Qual atriz foi a primeira brasileira indicada ao Oscar de Melhor Atriz?",
+"alternativas": [
+"Sônia Braga",
+"Glória Pires",
+"Regina Duarte",
+"Fernanda Montenegro"
+],
+"correta": 3
+},
+{
+"id": "f253d1ea0c",
+"nivel": 15,
+"categoria": "Esportes",
+"pergunta": "Quantos títulos mundiais de Fórmula 1 Nelson Piquet conquistou?",
+"alternativas": [
+"1",
+"2",
+"4",
+"3"
+],
+"correta": 3
+},
+{
+"id": "46958031ea",
+"nivel": 15,
+"categoria": "Tecnologia",
+"pergunta": "Qual foi o primeiro computador vendido pela Apple, em 1976?",
+"alternativas": [
+"Apple I",
+"Macintosh",
+"Lisa",
+"Apple II"
+],
+"correta": 0
+},
+{
+"id": "4aee6dd975",
+"nivel": 15,
+"categoria": "Culinária",
+"pergunta": "Qual técnica japonesa empana e frita legumes e frutos do mar numa massa leve?",
+"alternativas": [
+"Teriyaki",
+"Sukiyaki",
+"Tempurá",
+"Yakitori"
+],
+"correta": 2
+},
+{
+"id": "5573f9acec",
+"nivel": 15,
+"categoria": "Cultura geral",
+"pergunta": "Qual país inventou o papel-moeda?",
+"alternativas": [
+"China",
+"Itália",
+"Inglaterra",
+"Holanda"
+],
+"correta": 0
+},
+{
+"id": "495f00d666",
+"nivel": 15,
+"categoria": "Geografia",
+"pergunta": "Qual é a capital de Madagascar?",
+"alternativas": [
+"Moroni",
+"Maputo",
+"Antananarivo",
+"Port Louis"
+],
+"correta": 2
+},
+{
+"id": "7a7e39c449",
+"nivel": 15,
+"categoria": "História",
+"pergunta": "Qual povo esculpiu a cidade de Petra, na Jordânia?",
+"alternativas": [
+"Romanos",
+"Persas",
+"Nabateus",
+"Fenícios"
+],
+"correta": 2
+},
+{
+"id": "f34078070c",
+"nivel": 15,
+"categoria": "Ciência",
+"pergunta": "Até 2024, qual planeta tinha o maior número de luas conhecidas?",
+"alternativas": [
+"Júpiter",
+"Saturno",
+"Urano",
+"Netuno"
+],
+"correta": 1
+},
+{
+"id": "8ba4f1521e",
+"nivel": 15,
+"categoria": "Entretenimento",
+"pergunta": "Qual livro começa com a frase 'Chamai-me Ismael'?",
+"alternativas": [
+"A Ilha do Tesouro",
+"Vinte Mil Léguas Submarinas",
+"Moby Dick",
+"O Velho e o Mar"
+],
+"correta": 2
+},
+{
+"id": "fa221d7435",
+"nivel": 15,
+"categoria": "Matemática e lógica",
+"pergunta": "Qual é o menor número primo maior que 100?",
+"alternativas": [
+"103",
+"107",
+"109",
+"101"
+],
+"correta": 3
 }
 ];
