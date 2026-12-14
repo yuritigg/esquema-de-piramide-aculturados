@@ -85,6 +85,16 @@ python3 scripts/validar_perguntas.py
 
 O script mostra quantas perguntas existem em cada nível (e quantas faltam para chegar a 30) e aponta erros como nível inválido, categoria escrita errado, campo vazio, alternativas repetidas, letra da resposta inválida e perguntas duplicadas.
 
+## Atualizando o site
+
+Depois de conferir, rode o script que converte o CSV para o arquivo que o site lê (`js/perguntas.js`):
+
+```bash
+python3 scripts/gerar_perguntas_js.py
+```
+
+Sem esse passo, o jogo continua usando as perguntas antigas.
+
 ## Como o jogo usa o banco
 
 - O jogador sempre recebe uma pergunta sorteada **do nível em que está**.
