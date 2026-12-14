@@ -37,7 +37,9 @@ As perguntas ficam mais difíceis à medida que o jogador sobe. Quem está na fr
   - níveis 13 a 15: perguntas muito difíceis.
 - Os temas são variados: geografia, história, ciência, esportes, cultura pop, música, cinema, língua portuguesa, matemática, culinária etc.
 - O jogador sempre recebe uma pergunta **do nível em que está**.
-- Uma pergunta **nunca se repete** na mesma partida.
+- As alternativas aparecem **em ordem embaralhada**.
+- Uma pergunta **nunca se repete** na mesma partida. Entre partidas, o jogo dá preferência às perguntas que ainda não saíram.
+- Detalhes do banco de perguntas e de como escrevê-las: ver `docs/banco-de-perguntas.md`.
 - As perguntas são **sorteadas**. Ninguém escolhe perguntas para favorecer ou prejudicar um jogador.
 - Opcionalmente, todos os jogadores de uma rodada podem receber perguntas da mesma categoria, para equilibrar a partida.
 

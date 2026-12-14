@@ -1,0 +1,26 @@
+nivel,categoria,pergunta,a,b,c,d,correta
+1,Geografia,Quem pega praia no Brasil mergulha em qual oceano?,Índico,Atlântico,Ártico,Pacífico,B
+1,Matemática e lógica,Quantos dias tem um ano bissexto?,364,365,366,367,C
+2,Ciência,"Ao nível do mar, a água ferve a quantos graus Celsius?",0,50,100,212,C
+2,Cultura geral,Quantos dígitos tem o número do CPF?,9,10,11,12,C
+3,Cultura geral,Quem comemora bodas de ouro está completando quantos anos de casamento?,25,50,60,75,B
+3,História,"Em 1888, quem assinou a Lei Áurea, que aboliu a escravidão no Brasil?",Princesa Isabel,Dom Pedro II,Dom João VI,Deodoro da Fonseca,A
+4,História,"Até a inauguração de Brasília, em 1960, qual cidade era a capital do Brasil?",Rio de Janeiro,São Paulo,Salvador,Ouro Preto,A
+4,Língua portuguesa,Qual é o coletivo de lobos?,Vara,Rebanho,Alcateia,Cardume,C
+5,Geografia,O arquipélago de Fernando de Noronha pertence a qual estado?,Ceará,Paraíba,Rio Grande do Norte,Pernambuco,D
+5,Esportes,"No tênis, os pontos de um game começam em 15 e 30. Qual é a contagem seguinte?",35,40,45,50,B
+6,Matemática e lógica,"Em algarismos romanos, quanto vale a letra D?",50,100,500,1000,C
+6,Tecnologia,"Até 2017, um tweet tinha limite de quantos caracteres?",100,140,280,500,B
+7,Ciência,Qual órgão do corpo humano produz a insulina?,Baço,Pâncreas,Fígado,Tireoide,B
+7,Geografia,Qual é a capital do Canadá?,Toronto,Vancouver,Montreal,Ottawa,D
+8,Ciência,Qual gás ocupa a maior parte do ar que respiramos?,Nitrogênio,Gás carbônico,Hidrogênio,Oxigênio,A
+8,Culinária,Qual queijo vai na receita tradicional do tiramisù?,Cream cheese,Ricota,Burrata,Mascarpone,D
+9,Matemática e lógica,Quantas peças tem um jogo de dominó tradicional com números de 0 a 6?,24,28,30,32,B
+9,Entretenimento,Em que ano aconteceu a primeira edição do Rock in Rio?,1981,1985,1988,1991,B
+10,História,Quem foi o primeiro imperador de Roma?,Augusto,Rômulo,Júlio César,Nero,A
+10,História,"Quem é o autor do Plano Piloto de Brasília, o projeto urbanístico da capital?",Oscar Niemeyer,Lúcio Costa,Burle Marx,Juscelino Kubitschek,B
+11,Geografia,Qual estado brasileiro faz divisa com o maior número de outros estados?,Mato Grosso,Bahia,Minas Gerais,Goiás,B
+12,Cultura geral,A estátua do Cristo Redentor é revestida por um mosaico de qual pedra?,Calcário,Pedra-sabão,Mármore de Carrara,Granito,B
+13,Ciência,"Einstein ganhou o Nobel de Física, mas não pela relatividade. Qual descoberta o prêmio destacou?",Efeito fotoelétrico,Radioatividade,Buracos negros,Energia nuclear,A
+14,Esportes,"Dos cinco anéis olímpicos, três ficam na fileira de cima. Qual é a cor do anel do meio dessa fileira?",Azul,Amarelo,Vermelho,Preto,D
+15,História,"Nas moedas de centavos do Real lançadas em 1998, quem aparece na moeda de 50 centavos?",Deodoro da Fonseca,Barão do Rio Branco,Dom Pedro I,Tiradentes,B
