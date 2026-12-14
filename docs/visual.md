@@ -13,6 +13,13 @@ As imagens de referência estão em `assets/referencias/`:
 
 ---
 
+## Regras gerais de design
+
+- **Nenhum emoji**, em nenhuma tela, botão ou texto do jogo.
+- Nada de anotações escritas à mão; os rabiscos são só desenhos (espirais, estrelas, chifrinhos).
+
+---
+
 ## 1. Conceito
 
 **Caderno de escola + colagem de fanzine.** Tudo parece feito à mão e colado:
@@ -76,18 +83,18 @@ Os níveis vão do verde, na base, ao amarelo, no topo, passando por azul, lilá
 | 3 | `#84EFED` | `#22D6D2` |
 | 4 | `#8EC8FA` | `#1A9BF2` |
 | 5 | `#9BAAFC` | `#5468F5` |
-| 6 ✦ | `#B6A8F2` | `#7E68E8` |
+| 6 (checkpoint) | `#B6A8F2` | `#7E68E8` |
 | 7 | `#D5B1EC` | `#B072DE` |
 | 8 | `#F2AFF0` | `#E26BDD` |
-| 9 ✦ | `#F5AADA` | `#EC5FB8` |
+| 9 (checkpoint) | `#F5AADA` | `#EC5FB8` |
 | 10 | `#F8A3B4` | `#EE5A78` |
 | 11 | `#FCA0A2` | `#F05A5E` |
-| 12 ✦ | `#FAA69C` | `#F2705E` |
+| 12 (checkpoint) | `#FAA69C` | `#F2705E` |
 | 13 | `#FDBC94` | `#F79A55` |
 | 14 | `#FFD793` | `#FFB940` |
-| 15 🏁 | `#FFE98F` | `#FFD21F` |
+| 15 (topo) | `#FFE98F` | `#FFD21F` |
 
-✦ = checkpoint: borda tracejada preta, bandeirinha verde e etiqueta preta "CHECKPOINT". O nível 15 tem a etiqueta "CAMPEÃO".
+Níveis de checkpoint: borda tracejada preta, bandeirinha verde e etiqueta preta "CHECKPOINT". O nível 15 tem a etiqueta "CAMPEÃO".
 
 ---
 
@@ -101,7 +108,6 @@ As fontes são gratuitas (Google Fonts) e ficam salvas junto com o site, para el
 | Letra gótica de destaque (o "C", detalhes) | **UnifrakturMaguntia** | Só em uma letra ou outra, nunca em texto corrido |
 | Perguntas e alternativas | **Archivo** (Bold e ExtraBold) | Limpa e grossa, ótima de longe |
 | Linha de contexto ("RODADA 2 · ANDRÉ, MATURANA E LÉO") | **Courier Prime** ou **Special Elite**, em azul | Cara de máquina de escrever |
-| Rabiscos e anotações | **Permanent Marker** | Ex.: "boa!", "ihhh", setas |
 
 ---
 
@@ -150,7 +156,7 @@ As fontes são gratuitas (Google Fonts) e ficam salvas junto com o site, para el
 
 ### 6.4 Vez do jogador (passar a vez)
 - Tela cheia com o avatar grande do jogador da vez e "VEZ DO LÉO!".
-- Numa pergunta em grupo, aparece também o aviso "OS OUTROS, NÃO OLHEM 👀" e um botão **ESTOU PRONTO** para mostrar a pergunta.
+- Numa pergunta em grupo, aparece também o aviso "OS OUTROS, NÃO OLHEM" e um botão **ESTOU PRONTO** para mostrar a pergunta.
 
 ### 6.5 Pergunta
 - Igual à tela do vídeo:
@@ -159,9 +165,15 @@ As fontes são gratuitas (Google Fonts) e ficam salvas junto com o site, para el
   - selo do nível;
   - pergunta em letra grande;
   - 4 alternativas em grade 2×2.
-- Abaixo, as **ajudas** como 3 adesivos clicáveis: **UNIVERSITÁRIOS**, **50/50** e **PULO**. Uma ajuda já usada aparece riscada. Universitários aparece bloqueado em pergunta de grupo.
+- Abaixo, as **ajudas** como 3 **ícones** em formato de adesivo, sem texto:
+  - Universitários: três cabecinhas lado a lado (ou um capelo de formatura);
+  - 50/50: duas metades de um círculo, ou o número "50/50" desenhado como ícone;
+  - Pulo: uma seta fazendo um arco por cima.
+  - Ao lado de cada ícone há um **"i" pequeno**. Clicar nele abre um balão curto explicando o que a ajuda faz, sem usar a ajuda.
+  - Ajuda já usada: ícone acinzentado e riscado. Universitários fica bloqueado (acinzentado, com cadeado) numa pergunta de grupo.
 - Ao escolher, aparece o botão **RESPOSTA FINAL?**.
-- Numa pergunta em grupo, depois de confirmar, a tela mostra só "RESPOSTA GUARDADA ✔" e passa para o próximo do grupo.
+- **Jogador sozinho no nível:** depois de confirmar a resposta final, vai direto para a revelação.
+- **Pergunta em grupo (jogadores no mesmo nível):** depois de confirmar, a tela mostra só "RESPOSTA GUARDADA" e chama o próximo jogador do grupo. A revelação acontece quando todos do grupo tiverem respondido. Essa tela existe apenas nesse caso.
 
 ### 6.6 Revelação
 - Contagem "3… 2… 1…".
@@ -183,7 +195,7 @@ As fontes são gratuitas (Google Fonts) e ficam salvas junto com o site, para el
 
 | Arquivo | Formato | Quem faz | Observação |
 |---|---|---|---|
-| Logo do Aculturados | PNG com fundo transparente, ≥ 1200 px de largura | **Canal** (arquivo original) | O print do vídeo tem baixa resolução e fundo preto. Até chegar o original, o site usa o recorte do print. |
+| Logo do Aculturados | PNG com fundo transparente, mínimo de 1200 px de largura | **Canal** (arquivo original) | O print do vídeo tem baixa resolução e fundo preto. Até chegar o original, o site usa o recorte do print. |
 | "C" gótico do canal | PNG transparente ou SVG | **Canal** (arquivo original) | Usado como adesivo e como ícone da aba do navegador |
 | 9 avatares de jogador | PNG transparente, 1024 × 1024 | Gerados com IA (prompts abaixo) | `assets/avatares/avatar-01.png` … `avatar-09.png` |
 | Fundo de armários | JPG ou WebP, 1920 × 1080 | Gerado com IA (prompt abaixo) | `assets/fundos/armarios.webp` |
@@ -198,39 +210,43 @@ Os prompts estão em inglês porque a maioria dos geradores de imagem (ChatGPT/D
 
 ### 8.1 Avatares dos jogadores (9)
 
-**Estilo de referência:** os cartões dos jogadores na tela de pontuação do vídeo. São uma foto de busto recortada, com contorno branco grosso de adesivo, sobre um quadrado colorido levemente inclinado (verde neon ou azul royal), com rabiscos de caneta em volta.
+**Estilo:** personagens **caricatos, entre cartoon e grafite**, como os personagens de grafite de rua (referência: `assets/referencias/estilo-avatar-grafite.png`). Contorno preto grosso, proporções exageradas (cabeça grande, nariz grande, olhos pesados, chapéu ou acessório enorme), expressão marcante.
+
+O personagem é **em preto e branco** (tons de cinza com textura de spray), como as fotos dos jogadores no vídeo original. A cor fica só no cartão: o personagem recortado com borda branca de adesivo, sobre um quadrado verde neon ou azul royal levemente inclinado, com alguns rabiscos desenhados em volta.
 
 **Dicas para os 9 ficarem com a mesma cara:**
-- Gere todos **na mesma conversa ou sessão**, mandando a imagem `tela-pontuacao-video.png` como referência de estilo.
-- No Midjourney, use a mesma `--sref` (imagem de referência de estilo) e a mesma `--seed`.
+- Gere todos **na mesma conversa ou sessão**, anexando as duas referências: `estilo-avatar-grafite.png` (estilo do desenho) e `tela-pontuacao-video.png` (estilo do cartão).
+- No Midjourney, use a mesma `--sref` e a mesma `--seed` para todos.
 - Alterne o fundo: 5 em verde neon e 4 em azul royal.
-- Se o gerador não fizer fundo transparente, peça fundo branco liso e depois remova o fundo (por exemplo, no remove.bg ou no próprio Canva).
+- Uma alternativa que dá mais controle: gerar só o personagem em preto e branco, com fundo branco, e montar o cartão colorido no próprio site. Assim o fundo e a borda ficam idênticos nos 9. **Recomendo este caminho**: por isso há dois prompts abaixo.
 
-**Prompt base** (troque o trecho `[PERSONAGEM]`):
+**Prompt A: só o personagem (recomendado; o site monta o cartão)**
 
 ```
-Square 1:1 game avatar sticker. Head-and-shoulders photo-style portrait of [PERSONAGEM], cheerful and expressive face, looking at the camera, cut out with a thick white sticker border around the silhouette. Behind the person, a slightly tilted square card in [COR DE FUNDO], with hand-drawn doodles in neon green and royal blue marker around the head: spirals, little stars, devil horns, swirls and scribbles. Zine / collage aesthetic, Brazilian YouTube quiz show vibe, school notebook doodles, high contrast, punchy colors, clean edges. Plain white background outside the sticker. No text, no letters, no watermark.
+Black and white graffiti character illustration, street art cartoon style, head and shoulders, caricature with exaggerated proportions: oversized head, big nose, heavy eyelids, bold expression. [PERSONAGEM]. Thick black outlines, grayscale shading with spray paint texture and soft gradients, white highlights. Fully monochrome, no color at all. Centered, facing slightly to the side, plain pure white background, nothing else in the image. No text, no letters, no tags, no signature, no watermark.
 ```
 
-**Os 9 personagens** (pessoas fictícias, com visual de escola ou quiz):
+**Prompt B: cartão completo, já pronto**
 
-| # | Arquivo | `[PERSONAGEM]` | `[COR DE FUNDO]` |
+```
+Square 1:1 game avatar sticker. Black and white graffiti character illustration, street art cartoon style, head and shoulders, caricature with exaggerated proportions: oversized head, big nose, heavy eyelids, bold expression. [PERSONAGEM]. Thick black outlines, grayscale shading with spray paint texture; the character itself is fully monochrome. The character is cut out with a thick white sticker border and placed on a slightly tilted solid [COR DE FUNDO] square card, with a few simple hand-drawn marker doodles around the head (spirals, small stars, little devil horns) in neon green and royal blue. Plain white background outside the card. No text, no letters, no tags, no signature, no watermark.
+```
+
+**Os 9 personagens** (troque `[PERSONAGEM]`):
+
+| # | Arquivo | `[PERSONAGEM]` | `[COR DE FUNDO]` (prompt B) |
 |---|---|---|---|
-| 1 | avatar-01 | a nerdy young man with big round glasses, messy hair, holding an open book | neon green (#3DDC5A) |
-| 2 | avatar-02 | a young woman with dyed blue hair and a leather jacket, making the rock horns hand sign | royal blue (#1F5BFF) |
-| 3 | avatar-03 | a sporty young man in a football (soccer) jersey, holding a ball under his arm | neon green (#3DDC5A) |
-| 4 | avatar-04 | a young woman artist wearing a beret, paint smudges on her cheek, holding a paintbrush | royal blue (#1F5BFF) |
-| 5 | avatar-05 | a young gamer wearing a big headset and a hoodie, excited expression | neon green (#3DDC5A) |
-| 6 | avatar-06 | a young woman scientist in a lab coat and safety goggles on her forehead, holding a test tube | royal blue (#1F5BFF) |
-| 7 | avatar-07 | a skater teenager with a backwards cap, holding a skateboard over the shoulder | neon green (#3DDC5A) |
-| 8 | avatar-08 | a young woman singer holding a microphone, big curly hair, mid-song | royal blue (#1F5BFF) |
-| 9 | avatar-09 | a funny old professor with a big gray mustache and bow tie, raising one finger as if he knows the answer | neon green (#3DDC5A) |
+| 1 | avatar-01 | a laid-back guy wearing a huge bucket hat with ski goggles on top, braids, small hoop earring, chewing a toothpick | neon green |
+| 2 | avatar-02 | a sassy grandma with hair curlers, cat-eye glasses on a chain and a raised eyebrow | royal blue |
+| 3 | avatar-03 | a nerd with enormous thick glasses, buck teeth, braces and a tall messy cowlick | neon green |
+| 4 | avatar-04 | a punk rocker with a giant mohawk, nose ring, spiked collar, sticking out his tongue | royal blue |
+| 5 | avatar-05 | an 80s footballer with a big curly mullet, thick mustache, headband and a tank top jersey | neon green |
+| 6 | avatar-06 | a barbecue uncle with a trucker cap, bushy mustache, round belly showing at the bottom, holding a skewer | royal blue |
+| 7 | avatar-07 | a cool girl with two big space buns, hoop earrings, blowing a huge bubble gum bubble | neon green |
+| 8 | avatar-08 | a bald old professor with glasses at the tip of his nose, bow tie and one finger raised as if he knows the answer | royal blue |
+| 9 | avatar-09 | a skater kid with a backwards cap, a band-aid on his nose, gap-toothed grin and a hoodie | neon green |
 
-**Se preferirem usar fotos reais** (por exemplo, das pessoas do canal, com autorização delas), use este prompt com a foto anexada:
-
-```
-Turn the attached photo into a square 1:1 game avatar sticker in the same style as the reference image: keep the person's face and likeness, head-and-shoulders crop, thick white sticker border around the silhouette, slightly tilted [COR DE FUNDO] square card behind, neon green and royal blue hand-drawn marker doodles around the head (spirals, stars, devil horns, scribbles). Zine collage aesthetic, high contrast. Plain white background outside the sticker. No text.
-```
+Tamanho final: 1024 × 1024, PNG com fundo transparente (remova o fundo branco depois de gerar, por exemplo no remove.bg ou no Canva).
 
 ### 8.2 Fundo de armários (tela inicial e cadastro)
 
