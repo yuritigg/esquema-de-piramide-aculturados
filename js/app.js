@@ -185,7 +185,7 @@
     </div>`;
   }
 
-  /* Crédito do desenvolvedor (telas inicial e final). */
+  /* Crédito do desenvolvedor (só na classificação final). */
   function assinatura() {
     return `<a class="assinatura" href="https://www.instagram.com/ydtiggemann/" target="_blank" rel="noopener">
       <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5" fill="none" stroke="currentColor" stroke-width="2"/>
@@ -357,8 +357,7 @@
         ${temSalvo ? '<button class="botao azul" style="--r:-2deg;--d:1.9s" data-acao="continuar">CONTINUAR PARTIDA</button>' : ""}
         <button class="botao chamativo" style="--r:-2deg;--d:2s" data-acao="jogar">JOGAR</button>
         <button class="botao branco" style="--r:2deg;--d:2.15s" data-acao="regras">COMO JOGAR</button>
-      </div>
-      ${assinatura()}`;
+      </div>`;
   }
 
   /* ================= 2. Como jogar ================= */
@@ -1128,8 +1127,7 @@
         <div class="vitoria-nome">${esc(v.nome)}</div>
         <button class="botao chamativo" data-acao="ver-classificacao" style="--d:2.6s">VER CLASSIFICAÇÃO</button>
       </div>
-      <div style="position:absolute;inset:0;pointer-events:none;overflow:hidden">${confete}</div>
-      ${assinatura()}`;
+      <div style="position:absolute;inset:0;pointer-events:none;overflow:hidden">${confete}</div>`;
   }
 
   function telaClassificacao() {
@@ -1143,7 +1141,7 @@
           ${cartao(j.avatar, { r: i % 2 ? 3 : -3 })}
           <span class="nome">${esc(j.nome)}</span>
           <span class="caixa-nivel"><small>NÍVEL</small><b>${j.nivel}</b></span>
-          <span class="dados">${j.acertos} ACERTOS · ${j.erros} ERROS · ${j.ajudasUsadas} ${j.ajudasUsadas === 1 ? "AJUDA" : "AJUDAS"}</span>
+          <span class="dados">${j.acertos} ${j.acertos === 1 ? "ACERTO" : "ACERTOS"} · ${j.erros} ${j.erros === 1 ? "ERRO" : "ERROS"} · ${j.ajudasUsadas} ${j.ajudasUsadas === 1 ? "AJUDA" : "AJUDAS"}</span>
           ${j.id === f.vencedor ? '<span class="etiqueta venceu" style="--d:1.4s">CAMPEÃO</span>' : ""}
         </div>`
       )
